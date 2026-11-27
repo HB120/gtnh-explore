@@ -1,0 +1,7282 @@
+{
+ mutations = {
+  ["computronics.speciesScummy"] = {
+   {
+    a = "forestry.speciesTipsy",
+    b = "forestry.speciesExotic",
+    chance = 10.0,
+    cond = {
+     "该突变仅在夜晚时发生。",
+    },
+   },
+   {
+    a = "forestry.speciesAgrarian",
+    b = "forestry.speciesExotic",
+    chance = 2.0,
+    cond = {
+     "该突变需要蜂蜜酒作为蜂箱的基石才可发生。",
+     "该突变会在和[ocean, hot]类似的生物群系中。",
+     "该突变会在和[ocean, wet]类似的生物群系中。",
+     "该突变仅在夜晚时发生。",
+     "该突变会在温度处于温暖和地狱之间时发生。",
+    },
+   },
+  },
+  ["extrabees.species.abyss"] = {
+   {
+    a = "extrabees.species.shadow",
+    b = "extrabees.species.darkened",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.acidic"] = {
+   {
+    a = "extrabees.species.corrosive",
+    b = "extrabees.species.caustic",
+    chance = 4.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.alcohol"] = {
+   {
+    a = "forestry.speciesFarmerly",
+    b = "forestry.speciesMeadows",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.ancient"] = {
+   {
+    a = "forestry.speciesNoble",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.arid"] = {
+   {
+    a = "forestry.speciesMeadows",
+    b = "forestry.speciesFrugal",
+    chance = 10.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "forestry.speciesFrugal",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.artic"] = {
+   {
+    a = "forestry.speciesWintry",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.barren"] = {
+   {
+    a = "forestry.speciesCommon",
+    b = "extrabees.species.arid",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.black"] = {
+   {
+    a = "forestry.speciesValiant",
+    b = "extrabees.species.rock",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.blooming"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "extrabees.species.thriving",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.blue"] = {
+   {
+    a = "forestry.speciesValiant",
+    b = "extrabees.species.water",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.blutonium"] = {
+   {
+    a = "extrabees.species.cyanite",
+    b = "extrabees.species.yellorium",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.boggy"] = {
+   {
+    a = "forestry.speciesBoggy",
+    b = "extrabees.species.swamp",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.bone"] = {
+   {
+    a = "forestry.speciesForest",
+    b = "extrabees.species.desolate",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.brown"] = {
+   {
+    a = "forestry.speciesMarshy",
+    b = "forestry.speciesValiant",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.caustic"] = {
+   {
+    a = "forestry.speciesFiendish",
+    b = "extrabees.species.corrosive",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.celebratory"] = {
+   {
+    a = "forestry.speciesAustere",
+    b = "extrabees.species.excited",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.chad"] = {
+   {
+    a = "forestry.speciesCultivated",
+    b = "extrabees.species.celebratory",
+    chance = 5.0,
+    cond = {
+     "该突变只在二月 29到二月 29这段时间内发生。",
+     "该突变仅在白天时发生。",
+     "灵感来自于 ",
+     "[§4§lR§c§lu§6§ln§e§la§2§lk§a§la§b§li§r, boubou_19§r, Alastors_Game§r, ",
+     " BlueWeabo§r, Lewis_Saber§r, True_Aurastorm§r, ",
+     " mitchej123§r, minecraft7771§r, _Timbo§r, ",
+     " kuba6000§r, Alrightsc§r, YeetYeetDatBoi§r, ",
+     " DreamMasterXXL§r, Colen§r, OrderedSet§r]",
+    },
+   },
+  },
+  ["extrabees.species.coal"] = {
+   {
+    a = "extrabees.species.primeval",
+    b = "extrabees.species.growing",
+    chance = 8.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesRural",
+    b = "extrabees.species.primeval",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.coffee"] = {
+   {
+    a = "forestry.speciesFarmerly",
+    b = "forestry.speciesTropical",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.copper"] = {
+   {
+    a = "forestry.speciesModest",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesWintry",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.corrosive"] = {
+   {
+    a = "extrabees.species.malicious",
+    b = "extrabees.species.viscous",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.creeper"] = {
+   {
+    a = "forestry.speciesModest",
+    b = "extrabees.species.desolate",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.creosote"] = {
+   {
+    a = "extrabees.species.distilled",
+    b = "extrabees.species.coal",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.cyan"] = {
+   {
+    a = "extrabees.species.green",
+    b = "extrabees.species.blue",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.cyanite"] = {
+   {
+    a = "extrabees.species.nuclear",
+    b = "extrabees.species.yellorium",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.darkened"] = {
+   {
+    a = "extrabees.species.shadow",
+    b = "extrabees.species.rock",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.decomposing"] = {
+   {
+    a = "forestry.speciesMarshy",
+    b = "extrabees.species.barren",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.desolate"] = {
+   {
+    a = "extrabees.species.arid",
+    b = "extrabees.species.barren",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.diamond"] = {
+   {
+    a = "forestry.speciesCultivated",
+    b = "extrabees.species.lapis",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.distilled"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "extrabees.species.oil",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.ecstatic"] = {
+   {
+    a = "extrabees.species.excited",
+    b = "extrabees.species.energetic",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.emerald"] = {
+   {
+    a = "forestry.speciesForest",
+    b = "extrabees.species.lapis",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.energetic"] = {
+   {
+    a = "forestry.speciesDiligent",
+    b = "extrabees.species.excited",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.excited"] = {
+   {
+    a = "forestry.speciesValiant",
+    b = "forestry.speciesCultivated",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.farm"] = {
+   {
+    a = "forestry.speciesFarmerly",
+    b = "forestry.speciesMeadows",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.freezing"] = {
+   {
+    a = "extrabees.species.ocean",
+    b = "extrabees.species.artic",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.fruit"] = {
+   {
+    a = "extrabees.species.sweet",
+    b = "extrabees.species.thriving",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.fuel"] = {
+   {
+    a = "extrabees.species.distilled",
+    b = "extrabees.species.oil",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.fungal"] = {
+   {
+    a = "forestry.speciesBoggy",
+    b = "extrabees.species.fungal",
+    chance = 8.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesBoggy",
+    b = "forestry.speciesMiry",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.glowstone"] = {
+   {
+    a = "extrabees.species.tempered",
+    b = "extrabees.species.excited",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.glutinous"] = {
+   {
+    a = "forestry.speciesExotic",
+    b = "extrabees.species.viscous",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.gnawing"] = {
+   {
+    a = "forestry.speciesForest",
+    b = "extrabees.species.barren",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.gold"] = {
+   {
+    a = "forestry.speciesMajestic",
+    b = "extrabees.species.copper",
+    chance = 2.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMajestic",
+    b = "extrabees.species.iron",
+    chance = 2.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMajestic",
+    b = "extrabees.species.nickel",
+    chance = 2.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.granite"] = {
+   {
+    a = "forestry.speciesUnweary",
+    b = "extrabees.species.stone",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.gray"] = {
+   {
+    a = "extrabees.species.black",
+    b = "extrabees.species.white",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.green"] = {
+   {
+    a = "forestry.speciesTropical",
+    b = "forestry.speciesValiant",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.growing"] = {
+   {
+    a = "forestry.speciesForest",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.hazardous"] = {
+   {
+    a = "forestry.speciesAustere",
+    b = "extrabees.species.desolate",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.infectious"] = {
+   {
+    a = "forestry.speciesTropical",
+    b = "extrabees.species.malicious",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.ink"] = {
+   {
+    a = "extrabees.species.black",
+    b = "extrabees.species.ocean",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.iron"] = {
+   {
+    a = "forestry.speciesMeadows",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.jaded"] = {
+   {
+    a = "forestry.speciesEnded",
+    b = "extrabees.species.relic",
+    chance = 2.0,
+    cond = {
+     "灵感来自于 [jadedcat§r]",
+    },
+   },
+  },
+  ["extrabees.species.lapis"] = {
+   {
+    a = "forestry.speciesImperial",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.latex"] = {
+   {
+    a = "extrabees.species.distilled",
+    b = "extrabees.species.resin",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.lead"] = {
+   {
+    a = "forestry.speciesModest",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMeadows",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.lightblue"] = {
+   {
+    a = "extrabees.species.blue",
+    b = "extrabees.species.white",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.lightgray"] = {
+   {
+    a = "extrabees.species.gray",
+    b = "extrabees.species.white",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.limegreen"] = {
+   {
+    a = "extrabees.species.green",
+    b = "extrabees.species.white",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.magenta"] = {
+   {
+    a = "extrabees.species.purple",
+    b = "extrabees.species.pink",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.malicious"] = {
+   {
+    a = "forestry.speciesSinister",
+    b = "forestry.speciesTropical",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.milk"] = {
+   {
+    a = "forestry.speciesFarmerly",
+    b = "extrabees.species.water",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.mineral"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "extrabees.species.granite",
+    chance = 6.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.mystical"] = {
+   {
+    a = "forestry.speciesNoble",
+    b = "forestry.speciesMonastic",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.nickel"] = {
+   {
+    a = "forestry.speciesForest",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMarshy",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.nuclear"] = {
+   {
+    a = "extrabees.species.unstable",
+    b = "extrabees.species.tin",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "extrabees.species.unstable",
+    b = "extrabees.species.iron",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "extrabees.species.unstable",
+    b = "extrabees.species.zinc",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "extrabees.species.unstable",
+    b = "extrabees.species.nickel",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "extrabees.species.unstable",
+    b = "extrabees.species.lead",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "extrabees.species.unstable",
+    b = "extrabees.species.copper",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.ocean"] = {
+   {
+    a = "forestry.speciesDiligent",
+    b = "extrabees.species.water",
+    chance = 10.0,
+    cond = {
+     "该突变只可能在ocean生物群系中发生。",
+    },
+   },
+  },
+  ["extrabees.species.oil"] = {
+   {
+    a = "forestry.speciesFrugal",
+    b = "extrabees.species.primeval",
+    chance = 8.0,
+    cond = {
+    },
+   },
+   {
+    a = "extrabees.species.ocean",
+    b = "extrabees.species.primeval",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.orange"] = {
+   {
+    a = "extrabees.species.red",
+    b = "extrabees.species.yellow",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.pink"] = {
+   {
+    a = "extrabees.species.red",
+    b = "extrabees.species.white",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.platinum"] = {
+   {
+    a = "extrabees.species.gold",
+    b = "extrabees.species.silver",
+    chance = 2.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.prehistoric"] = {
+   {
+    a = "extrabees.species.primeval",
+    b = "extrabees.species.ancient",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.primeval"] = {
+   {
+    a = "forestry.speciesSecluded",
+    b = "extrabees.species.ancient",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.purple"] = {
+   {
+    a = "extrabees.species.red",
+    b = "extrabees.species.blue",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.quantum"] = {
+   {
+    a = "forestry.speciesSpectral",
+    b = "extrabees.species.spatial",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.red"] = {
+   {
+    a = "forestry.speciesForest",
+    b = "forestry.speciesValiant",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.relic"] = {
+   {
+    a = "forestry.speciesImperial",
+    b = "extrabees.species.prehistoric",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.resin"] = {
+   {
+    a = "forestry.speciesMiry",
+    b = "extrabees.species.primeval",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.ripening"] = {
+   {
+    a = "extrabees.species.sweet",
+    b = "extrabees.species.growing",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.river"] = {
+   {
+    a = "forestry.speciesDiligent",
+    b = "extrabees.species.water",
+    chance = 10.0,
+    cond = {
+     "该突变只可能在river生物群系中发生。",
+    },
+   },
+  },
+  ["extrabees.species.rotten"] = {
+   {
+    a = "forestry.speciesMeadows",
+    b = "extrabees.species.desolate",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.ruby"] = {
+   {
+    a = "forestry.speciesModest",
+    b = "extrabees.species.lapis",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.sapphire"] = {
+   {
+    a = "extrabees.species.water",
+    b = "extrabees.species.lapis",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.shadow"] = {
+   {
+    a = "forestry.speciesSinister",
+    b = "extrabees.species.rock",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.silver"] = {
+   {
+    a = "forestry.speciesMajestic",
+    b = "extrabees.species.zinc",
+    chance = 2.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMajestic",
+    b = "extrabees.species.tin",
+    chance = 2.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMajestic",
+    b = "extrabees.species.lead",
+    chance = 2.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.spatial"] = {
+   {
+    a = "forestry.speciesHermitic",
+    b = "extrabees.species.unusual",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.sticky"] = {
+   {
+    a = "extrabees.species.viscous",
+    b = "extrabees.species.glutinous",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.stone"] = {
+   {
+    a = "forestry.speciesDiligent",
+    b = "extrabees.species.rock",
+    chance = 12.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.sugar"] = {
+   {
+    a = "forestry.speciesRural",
+    b = "extrabees.species.sweet",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.swamp"] = {
+   {
+    a = "forestry.speciesMiry",
+    b = "extrabees.species.water",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.sweet"] = {
+   {
+    a = "forestry.speciesValiant",
+    b = "forestry.speciesDiligent",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.tempered"] = {
+   {
+    a = "forestry.speciesFiendish",
+    b = "extrabees.species.basalt",
+    chance = 30.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+  },
+  ["extrabees.species.thriving"] = {
+   {
+    a = "forestry.speciesUnweary",
+    b = "extrabees.species.growing",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.tin"] = {
+   {
+    a = "forestry.speciesTropical",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMarshy",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.unstable"] = {
+   {
+    a = "extrabees.species.prehistoric",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.unusual"] = {
+   {
+    a = "forestry.speciesSecluded",
+    b = "forestry.speciesEnded",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.virulent"] = {
+   {
+    a = "extrabees.species.malicious",
+    b = "extrabees.species.infectious",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.viscous"] = {
+   {
+    a = "forestry.speciesExotic",
+    b = "extrabees.species.water",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.volcanic"] = {
+   {
+    a = "forestry.speciesDemonic",
+    b = "extrabees.species.tempered",
+    chance = 20.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+  },
+  ["extrabees.species.white"] = {
+   {
+    a = "forestry.speciesWintry",
+    b = "forestry.speciesValiant",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.yellorium"] = {
+   {
+    a = "forestry.speciesFrugal",
+    b = "extrabees.species.nuclear",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.yellow"] = {
+   {
+    a = "forestry.speciesMeadows",
+    b = "forestry.speciesValiant",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["extrabees.species.zinc"] = {
+   {
+    a = "forestry.speciesWintry",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesTropical",
+    b = "extrabees.species.mineral",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesAgrarian"] = {
+   {
+    a = "forestry.speciesFarmerly",
+    b = "forestry.speciesIndustrious",
+    chance = 6.0,
+    cond = {
+     "该突变只可能在plains生物群系中发生。",
+    },
+   },
+  },
+  ["forestry.speciesAustere"] = {
+   {
+    a = "forestry.speciesModest",
+    b = "forestry.speciesFrugal",
+    chance = 8.0,
+    cond = {
+     "该突变会在温度处于炙热和地狱之间时发生。",
+     "该突变仅在湿度为干旱时发生。",
+    },
+   },
+  },
+  ["forestry.speciesAvenging"] = {
+   {
+    a = "forestry.speciesVengeful",
+    b = "forestry.speciesVindictive",
+    chance = 4.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesBoggy"] = {
+   {
+    a = "forestry.speciesMarshy",
+    b = "forestry.speciesMiry",
+    chance = 9.0,
+    cond = {
+     "该突变仅在温度为温暖时发生。",
+     "该突变仅在湿度为潮湿时发生。",
+    },
+   },
+  },
+  ["forestry.speciesCommon"] = {
+   {
+    a = "forestry.speciesWintry",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMeadows",
+    b = "forestry.speciesTropical",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMeadows",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "extrabees.species.rock",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "forestry.speciesTropical",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "forestry.speciesWintry",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "forestry.speciesMarshy",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "forestry.speciesModest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMeadows",
+    b = "forestry.speciesWintry",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "extrabees.species.basalt",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "forestry.speciesMarshy",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "forestry.speciesTropical",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "extrabees.species.basalt",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMarshy",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesWintry",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "forestry.speciesForest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "forestry.speciesWintry",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMeadows",
+    b = "forestry.speciesModest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesModest",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "forestry.speciesForest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesModest",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "forestry.speciesTropical",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMeadows",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "forestry.speciesMarshy",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "forestry.speciesMeadows",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "forestry.speciesWintry",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMarshy",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "forestry.speciesForest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesModest",
+    b = "forestry.speciesWintry",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "forestry.speciesModest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "forestry.speciesTropical",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesTropical",
+    b = "forestry.speciesWintry",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesTropical",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesTropical",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "forestry.speciesModest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "forestry.speciesMeadows",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesTropical",
+    b = "forestry.speciesMarshy",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesWintry",
+    b = "forestry.speciesMarshy",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMeadows",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesTropical",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "forestry.speciesWintry",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "forestry.speciesTropical",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "forestry.speciesMarshy",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "forestry.speciesModest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesModest",
+    b = "forestry.speciesMarshy",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "forestry.speciesModest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "forestry.speciesMeadows",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "forestry.speciesMeadows",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "forestry.speciesWintry",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "forestry.speciesMeadows",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMeadows",
+    b = "forestry.speciesMarshy",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesModest",
+    b = "forestry.speciesTropical",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesForest",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "forestry.speciesMarshy",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesWintry",
+    b = "extrabees.species.rock",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesModest",
+    b = "extrabees.species.basalt",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesMarshy",
+    b = "extrabees.species.water",
+    chance = 15.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "forestry.speciesForest",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesCultivated"] = {
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "forestry.speciesCommon",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesTropical",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesMarshy",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesCommon",
+    b = "extrabees.species.rock",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesAttuned",
+    b = "forestry.speciesCommon",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesForest",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesCommon",
+    b = "extrabees.species.water",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesWintry",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesMeadows",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesCommon",
+    b = "extrabees.species.basalt",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesModest",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "forestry.speciesCommon",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "forestry.speciesCommon",
+    chance = 12.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesDemonic"] = {
+   {
+    a = "forestry.speciesSinister",
+    b = "forestry.speciesFiendish",
+    chance = 25.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+  },
+  ["forestry.speciesDiligent"] = {
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesCultivated",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesEdenic"] = {
+   {
+    a = "forestry.speciesExotic",
+    b = "forestry.speciesTropical",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesExotic"] = {
+   {
+    a = "forestry.speciesAustere",
+    b = "forestry.speciesTropical",
+    chance = 12.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesFarmerly"] = {
+   {
+    a = "forestry.speciesRural",
+    b = "forestry.speciesUnweary",
+    chance = 10.0,
+    cond = {
+     "该突变只可能在plains生物群系中发生。",
+    },
+   },
+  },
+  ["forestry.speciesFiendish"] = {
+   {
+    a = "forestry.speciesSinister",
+    b = "forestry.speciesCultivated",
+    chance = 40.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+   {
+    a = "forestry.speciesSinister",
+    b = "forestry.speciesTropical",
+    chance = 40.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+   {
+    a = "forestry.speciesSinister",
+    b = "extrabees.species.basalt",
+    chance = 40.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+   {
+    a = "forestry.speciesSinister",
+    b = "forestry.speciesModest",
+    chance = 40.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+  },
+  ["forestry.speciesFrugal"] = {
+   {
+    a = "forestry.speciesModest",
+    b = "forestry.speciesFiendish",
+    chance = 10.0,
+    cond = {
+     "该突变会在温度处于炙热和地狱之间时发生。",
+     "该突变仅在湿度为干旱时发生。",
+    },
+   },
+   {
+    a = "forestry.speciesModest",
+    b = "forestry.speciesSinister",
+    chance = 16.0,
+    cond = {
+     "该突变会在温度处于炙热和地狱之间时发生。",
+     "该突变仅在湿度为干旱时发生。",
+    },
+   },
+  },
+  ["forestry.speciesGlacial"] = {
+   {
+    a = "forestry.speciesIcy",
+    b = "forestry.speciesWintry",
+    chance = 8.0,
+    cond = {
+     "该突变会在温度处于严寒和寒冷之间时发生。",
+    },
+   },
+  },
+  ["forestry.speciesHermitic"] = {
+   {
+    a = "forestry.speciesMonastic",
+    b = "forestry.speciesSecluded",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesHeroic"] = {
+   {
+    a = "forestry.speciesSteadfast",
+    b = "forestry.speciesValiant",
+    chance = 6.0,
+    cond = {
+     "该突变只可能在forest生物群系中发生。",
+    },
+   },
+  },
+  ["forestry.speciesIcy"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "forestry.speciesWintry",
+    chance = 12.0,
+    cond = {
+     "该突变会在温度处于严寒和寒冷之间时发生。",
+    },
+   },
+  },
+  ["forestry.speciesImperial"] = {
+   {
+    a = "forestry.speciesNoble",
+    b = "forestry.speciesMajestic",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesIndustrious"] = {
+   {
+    a = "forestry.speciesDiligent",
+    b = "forestry.speciesUnweary",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesLeporine"] = {
+   {
+    a = "forestry.speciesMeadows",
+    b = "forestry.speciesForest",
+    chance = 10.0,
+    cond = {
+     "该突变只在三月 29到四月 15这段时间内发生。",
+    },
+   },
+  },
+  ["forestry.speciesMajestic"] = {
+   {
+    a = "forestry.speciesNoble",
+    b = "forestry.speciesCultivated",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesMerry"] = {
+   {
+    a = "forestry.speciesWintry",
+    b = "forestry.speciesForest",
+    chance = 10.0,
+    cond = {
+     "该突变只在十二月 21到十二月 27这段时间内发生。",
+    },
+   },
+  },
+  ["forestry.speciesMiry"] = {
+   {
+    a = "forestry.speciesMarshy",
+    b = "forestry.speciesNoble",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为温暖时发生。",
+     "该突变仅在湿度为潮湿时发生。",
+    },
+   },
+  },
+  ["forestry.speciesNoble"] = {
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesCultivated",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesPhantasmal"] = {
+   {
+    a = "forestry.speciesSpectral",
+    b = "forestry.speciesEnded",
+    chance = 2.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesRural"] = {
+   {
+    a = "forestry.speciesMeadows",
+    b = "forestry.speciesDiligent",
+    chance = 12.0,
+    cond = {
+     "该突变只可能在plains生物群系中发生。",
+    },
+   },
+  },
+  ["forestry.speciesSecluded"] = {
+   {
+    a = "forestry.speciesMonastic",
+    b = "forestry.speciesAustere",
+    chance = 12.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesSinister"] = {
+   {
+    a = "forestry.speciesCultivated",
+    b = "forestry.speciesTropical",
+    chance = 60.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+   {
+    a = "forestry.speciesCultivated",
+    b = "extrabees.species.basalt",
+    chance = 60.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+   {
+    a = "forestry.speciesCultivated",
+    b = "forestry.speciesModest",
+    chance = 60.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+  },
+  ["forestry.speciesSpectral"] = {
+   {
+    a = "forestry.speciesHermitic",
+    b = "forestry.speciesEnded",
+    chance = 4.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesTipsy"] = {
+   {
+    a = "forestry.speciesWintry",
+    b = "forestry.speciesMeadows",
+    chance = 10.0,
+    cond = {
+     "该突变只在十二月 27到一月 2这段时间内发生。",
+    },
+   },
+  },
+  ["forestry.speciesTricky"] = {
+   {
+    a = "forestry.speciesSinister",
+    b = "forestry.speciesCommon",
+    chance = 10.0,
+    cond = {
+     "该突变只在十月 15到十一月 3这段时间内发生。",
+    },
+   },
+  },
+  ["forestry.speciesUnweary"] = {
+   {
+    a = "forestry.speciesDiligent",
+    b = "forestry.speciesCultivated",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesVengeful"] = {
+   {
+    a = "forestry.speciesMonastic",
+    b = "forestry.speciesVindictive",
+    chance = 8.0,
+    cond = {
+    },
+   },
+   {
+    a = "forestry.speciesDemonic",
+    b = "forestry.speciesVindictive",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["forestry.speciesVindictive"] = {
+   {
+    a = "forestry.speciesMonastic",
+    b = "forestry.speciesDemonic",
+    chance = 4.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.black"] = {
+   {
+    a = "gendustry.bee.white",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.blue"] = {
+   {
+    a = "forestry.speciesForest",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.brown"] = {
+   {
+    a = "forestry.speciesTropical",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.cyan"] = {
+   {
+    a = "gendustry.bee.blue",
+    b = "gendustry.bee.green",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.derpious"] = {
+   {
+    a = "forestry.speciesMarshy",
+    b = "forestry.speciesCultivated",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.gray"] = {
+   {
+    a = "gendustry.bee.black",
+    b = "gendustry.bee.white",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.green"] = {
+   {
+    a = "gendustry.bee.blue",
+    b = "gendustry.bee.yellow",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.lightblue"] = {
+   {
+    a = "gendustry.bee.white",
+    b = "gendustry.bee.blue",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.lime"] = {
+   {
+    a = "gendustry.bee.white",
+    b = "gendustry.bee.green",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.magenta"] = {
+   {
+    a = "gendustry.bee.blue",
+    b = "gendustry.bee.pink",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.orange"] = {
+   {
+    a = "gendustry.bee.yellow",
+    b = "gendustry.bee.red",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.pink"] = {
+   {
+    a = "gendustry.bee.white",
+    b = "gendustry.bee.red",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.purple"] = {
+   {
+    a = "gendustry.bee.red",
+    b = "gendustry.bee.blue",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.red"] = {
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.silver"] = {
+   {
+    a = "gendustry.bee.gray",
+    b = "gendustry.bee.white",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.white"] = {
+   {
+    a = "forestry.speciesWintry",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gendustry.bee.yellow"] = {
+   {
+    a = "forestry.speciesModest",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesAcentauri"] = {
+   {
+    a = "gregtech.bee.speciesCentauri",
+    b = "gregtech.bee.speciesInfinitycatalyst",
+    chance = 3.0,
+    cond = {
+     "该突变需要半人马座α星Bb地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 aCentauri",
+    },
+   },
+  },
+  ["gregtech.bee.speciesAir"] = {
+   {
+    a = "magicbees.speciesSupernatural",
+    b = "magicbees.speciesWindy",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为炙热时发生。",
+     "该突变需要风之魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesAluminium"] = {
+   {
+    a = "gregtech.bee.speciesNickel",
+    b = "gregtech.bee.speciesZinc",
+    chance = 9.0,
+    cond = {
+     "该突变需要铝块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesAmber"] = {
+   {
+    a = "gregtech.bee.speciesThaumiumdust",
+    b = "gregtech.bee.speciesStickyresin",
+    chance = 10.0,
+    cond = {
+     "该突变需要琥珀块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesAmericium"] = {
+   {
+    a = "gregtech.bee.speciesLutetium",
+    b = "gregtech.bee.speciesChrome",
+    chance = 1.25,
+    cond = {
+     "该突变需要镅块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesApatite"] = {
+   {
+    a = "gregtech.bee.speciesAsh",
+    b = "gregtech.bee.speciesCoal",
+    chance = 10.0,
+    cond = {
+     "该突变需要磷灰石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesArcaneshards"] = {
+   {
+    a = "gregtech.bee.speciesThaumiumshard",
+    b = "gregtech.bee.speciesEnddust",
+    chance = 5.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要实验台阶作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesArgon"] = {
+   {
+    a = "gregtech.bee.speciesHelium",
+    b = "gregtech.bee.speciesLich",
+    chance = 8.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesArsenic"] = {
+   {
+    a = "gregtech.bee.speciesZinc",
+    b = "gregtech.bee.speciesSilver",
+    chance = 10.0,
+    cond = {
+     "该突变需要砷块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesAsh"] = {
+   {
+    a = "gregtech.bee.speciesCoal",
+    b = "gregtech.bee.speciesClay",
+    chance = 10.0,
+    cond = {
+     "该突变仅在温度为地狱时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesAstralsilver"] = {
+   {
+    a = "gregtech.bee.speciesSilver",
+    b = "gregtech.bee.speciesIron",
+    chance = 3.0,
+    cond = {
+     "该突变需要星辰银块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesBarnarda"] = {
+   {
+    a = "gregtech.bee.speciesMakemake",
+    b = "gregtech.bee.speciesThorium",
+    chance = 1.5,
+    cond = {
+     "该突变需要巴纳德E地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Barnard E",
+    },
+   },
+  },
+  ["gregtech.bee.speciesBarnardac"] = {
+   {
+    a = "gregtech.bee.speciesBarnarda",
+    b = "gregtech.bee.speciesAmericium",
+    chance = 1.5,
+    cond = {
+     "该突变需要巴纳德E地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Barnarda C",
+    },
+   },
+  },
+  ["gregtech.bee.speciesBarnardae"] = {
+   {
+    a = "gregtech.bee.speciesBarnarda",
+    b = "gregtech.bee.speciesDivided",
+    chance = 1.5,
+    cond = {
+     "该突变需要巴纳德E地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Barnard E",
+    },
+   },
+  },
+  ["gregtech.bee.speciesBarnardaf"] = {
+   {
+    a = "gregtech.bee.speciesBarnarda",
+    b = "gregtech.bee.speciesNeutronium",
+    chance = 1.5,
+    cond = {
+     "该突变需要巴纳德F地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Barnard F",
+    },
+   },
+  },
+  ["gregtech.bee.speciesBedrockium"] = {
+   {
+    a = "gregtech.bee.speciesExplosive",
+    b = "gregtech.bee.speciesDiamond",
+    chance = 2.0,
+    cond = {
+     "该突变需要基岩块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesBlackplutonium"] = {
+   {
+    a = "gregtech.bee.speciesPluto",
+    b = "gregtech.bee.speciesPlutonium",
+    chance = 2.0,
+    cond = {
+     "该突变需要黑钚块作为蜂箱的基石才可发生。",
+     "需要维度 Pluto",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCaelestis"] = {
+   {
+    a = "gregtech.bee.speciesDiamond",
+    b = "gregtech.bee.speciesDivided",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesCallisto"] = {
+   {
+    a = "gregtech.bee.speciesJupiter",
+    b = "extrabees.species.artic",
+    chance = 15.0,
+    cond = {
+     "该突变需要木卫四地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Callisto",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCallistoice"] = {
+   {
+    a = "gregtech.bee.speciesCallisto",
+    b = "extrabees.species.freezing",
+    chance = 7.0,
+    cond = {
+     "该突变需要木卫四玄冰块作为蜂箱的基石才可发生。",
+     "需要维度 Callisto",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCentauri"] = {
+   {
+    a = "gregtech.bee.speciesMakemake",
+    b = "gregtech.bee.speciesDesh",
+    chance = 3.0,
+    cond = {
+     "该突变需要半人马座α星Bb地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Kuiper Belt",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCeres"] = {
+   {
+    a = "gregtech.bee.speciesMars",
+    b = "gregtech.bee.speciesMeteoriciron",
+    chance = 20.0,
+    cond = {
+     "该突变需要谷神星地底岩石作为蜂箱的基石才可发生。",
+     "需要维度 Ceres",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCertus"] = {
+   {
+    a = "forestry.speciesHermitic",
+    b = "gregtech.bee.speciesLapis",
+    chance = 10.0,
+    cond = {
+     "该突变需要赛特斯石英块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesChaos"] = {
+   {
+    a = "gregtech.bee.speciesOrder",
+    b = "gregtech.bee.speciesFire",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+     "该突变需要混沌魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesChrome"] = {
+   {
+    a = "gregtech.bee.speciesTitanium",
+    b = "gregtech.bee.speciesRuby",
+    chance = 5.0,
+    cond = {
+     "该突变需要铬块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesClay"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "forestry.speciesDiligent",
+    chance = 10.0,
+    cond = {
+     "该突变需要黏土块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCoal"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "gregtech.bee.speciesPeat",
+    chance = 9.0,
+    cond = {
+     "该突变需要煤炭块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesConductiveiron"] = {
+   {
+    a = "gregtech.bee.speciesRedstonealloy",
+    b = "gregtech.bee.speciesIron",
+    chance = 8.0,
+    cond = {
+     "该突变需要导电铁块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCoolant"] = {
+   {
+    a = "forestry.speciesIcy",
+    b = "forestry.speciesGlacial",
+    chance = 10.0,
+    cond = {
+     "该突变需要冷却液作为蜂箱的基石才可发生。",
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCopper"] = {
+   {
+    a = "forestry.speciesMajestic",
+    b = "gregtech.bee.speciesClay",
+    chance = 13.0,
+    cond = {
+     "该突变需要铜块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCosmicneutronium"] = {
+   {
+    a = "gregtech.bee.speciesNeutronium",
+    b = "gregtech.bee.speciesBarnardaf",
+    chance = 0.69999998807907,
+    cond = {
+     "该突变需要宇宙中子态素块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCryolite"] = {
+   {
+    a = "gregtech.bee.speciesLead",
+    b = "gregtech.bee.speciesSilver",
+    chance = 9.0,
+    cond = {
+     "该突变需要冰晶石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesCryotheum"] = {
+   {
+    a = "gregtech.bee.speciesRedstone",
+    b = "gregtech.bee.speciesCoolant",
+    chance = 4.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesDarksteel"] = {
+   {
+    a = "gregtech.bee.speciesElectricalsteel",
+    b = "forestry.speciesDemonic",
+    chance = 7.0,
+    cond = {
+     "该突变需要玄钢块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesDeimos"] = {
+   {
+    a = "gregtech.bee.speciesMars",
+    b = "gregtech.bee.speciesSpace",
+    chance = 20.0,
+    cond = {
+     "该突变需要火卫二地底岩石作为蜂箱的基石才可发生。",
+     "需要维度 Deimos",
+    },
+   },
+  },
+  ["gregtech.bee.speciesDesh"] = {
+   {
+    a = "gregtech.bee.speciesMars",
+    b = "gregtech.bee.speciesTitanium",
+    chance = 9.0,
+    cond = {
+     "该突变需要戴斯块作为蜂箱的基石才可发生。",
+     "需要维度 Mars",
+    },
+   },
+  },
+  ["gregtech.bee.speciesDiamond"] = {
+   {
+    a = "gregtech.bee.speciesCertus",
+    b = "gregtech.bee.speciesCoal",
+    chance = 3.0,
+    cond = {
+     "该突变需要钻石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesDivided"] = {
+   {
+    a = "gregtech.bee.speciesDiamond",
+    b = "gregtech.bee.speciesIron",
+    chance = 3.0,
+    cond = {
+     "该突变需要不稳定金属方块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesDob"] = {
+   {
+    a = "gregtech.bee.speciesNaquadah",
+    b = "gregtech.bee.speciesThaumiumshard",
+    chance = 2.0,
+    cond = {
+     "该突变需要进阶太阳能板 II作为蜂箱的基石才可发生。",
+     "需要生物群系 END Biome",
+    },
+   },
+  },
+  ["gregtech.bee.speciesDragonessence"] = {
+   {
+    a = "gregtech.bee.speciesEctoplasma",
+    b = "gregtech.bee.speciesArcaneshards",
+    chance = 4.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要基础精华祭坛作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesDrake"] = {
+   {
+    a = "gregtech.bee.speciesEssentia",
+    b = "gregtech.bee.speciesThauminite",
+    chance = 5.0,
+    cond = {
+     "该突变需要觉醒龙线圈方块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEarth"] = {
+   {
+    a = "gregtech.bee.speciesWater",
+    b = "gregtech.bee.speciesFire",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为温暖时发生。",
+     "该突变需要地之魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEctoplasma"] = {
+   {
+    a = "forestry.speciesEnded",
+    b = "gregtech.bee.speciesEnddust",
+    chance = 5.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要幽灵树原木作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesElectricalsteel"] = {
+   {
+    a = "gregtech.bee.speciesSteel",
+    b = "forestry.speciesDemonic",
+    chance = 9.0,
+    cond = {
+     "该突变需要磁钢块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesElectrotine"] = {
+   {
+    a = "gregtech.bee.speciesRedstone",
+    b = "gregtech.bee.speciesGold",
+    chance = 5.0,
+    cond = {
+     "该突变需要蓝石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesElven"] = {
+   {
+    a = "gregtech.bee.speciesManasteel",
+    b = "magicbees.speciesTCVoid",
+    chance = 5.0,
+    cond = {
+     "该突变需要源质钢块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEmerald"] = {
+   {
+    a = "gregtech.bee.speciesOlivine",
+    b = "gregtech.bee.speciesDiamond",
+    chance = 4.0,
+    cond = {
+     "该突变需要绿宝石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEnceladus"] = {
+   {
+    a = "gregtech.bee.speciesSaturn",
+    b = "gregtech.bee.speciesChrome",
+    chance = 12.5,
+    cond = {
+     "该突变需要土卫二雪作为蜂箱的基石才可发生。",
+     "需要维度 Enceladus",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEnddust"] = {
+   {
+    a = "forestry.speciesEnded",
+    b = "gregtech.bee.speciesStainlesssteel",
+    chance = 8.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要末影粉末矿石作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEnderium"] = {
+   {
+    a = "gregtech.bee.speciesPlatinum",
+    b = "forestry.speciesPhantasmal",
+    chance = 3.0,
+    cond = {
+     "该突变需要末影（te）块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEndermanhead"] = {
+   {
+    a = "gregtech.bee.speciesEnderium",
+    b = "gregtech.bee.speciesStardust",
+    chance = 4.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要末影黏浆作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEndium"] = {
+   {
+    a = "forestry.speciesEnded",
+    b = "gregtech.bee.speciesThaumiumdust",
+    chance = 8.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要终末块作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEndshard"] = {
+   {
+    a = "gregtech.bee.speciesNethershard",
+    b = "gregtech.bee.speciesEnddust",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+     "该突变需要末影之眼块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEnergeticalloy"] = {
+   {
+    a = "gregtech.bee.speciesRedstonealloy",
+    b = "forestry.speciesDemonic",
+    chance = 9.0,
+    cond = {
+     "该突变需要充能合金块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEnergy"] = {
+   {
+    a = "forestry.speciesDemonic",
+    b = "extrabees.species.volcanic",
+    chance = 10.0,
+    cond = {
+     "该突变需要热冷却液作为蜂箱的基石才可发生。",
+     "需要生物群系 Boneyard Biome",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEssentia"] = {
+   {
+    a = "gregtech.bee.speciesShadowmetal",
+    b = "gregtech.bee.speciesSparkeling",
+    chance = 5.0,
+    cond = {
+     "该突变需要复相魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEuropa"] = {
+   {
+    a = "gregtech.bee.speciesJupiter",
+    b = "gregtech.bee.speciesIron",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+     "该突变需要木卫二地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Europa",
+    },
+   },
+  },
+  ["gregtech.bee.speciesEuropium"] = {
+   {
+    a = "gregtech.bee.speciesNeodymium",
+    b = "gregtech.bee.speciesHydrogen",
+    chance = 1.25,
+    cond = {
+     "该突变需要铕块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesExplosive"] = {
+   {
+    a = "gregtech.bee.speciesFirestone",
+    b = "gregtech.bee.speciesCoal",
+    chance = 4.0,
+    cond = {
+     "该突变需要工业TNT作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesFertilizer"] = {
+   {
+    a = "gregtech.bee.speciesAsh",
+    b = "gregtech.bee.speciesApatite",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesFire"] = {
+   {
+    a = "magicbees.speciesSupernatural",
+    b = "gregtech.bee.speciesAir",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为地狱时发生。",
+     "该突变需要火之魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesFireessence"] = {
+   {
+    a = "gregtech.bee.speciesFirestone",
+    b = "gregtech.bee.speciesArcaneshards",
+    chance = 4.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要炎之精华祭坛作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesFirestone"] = {
+   {
+    a = "gregtech.bee.speciesRedstone",
+    b = "gregtech.bee.speciesRuby",
+    chance = 4.0,
+    cond = {
+     "该突变需要火石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesFluix"] = {
+   {
+    a = "gregtech.bee.speciesRedstone",
+    b = "gregtech.bee.speciesLapis",
+    chance = 7.0,
+    cond = {
+     "该突变需要福鲁伊克斯块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesFluorine"] = {
+   {
+    a = "gregtech.bee.speciesNitrogen",
+    b = "gregtech.bee.speciesHydrogen",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesGaiaspirit"] = {
+   {
+    a = "gregtech.bee.speciesNaquadah",
+    b = "gregtech.bee.speciesTerrasteel",
+    chance = 0.33333334326744,
+    cond = {
+     "该突变需要盖亚之魂框架作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesGanymede"] = {
+   {
+    a = "gregtech.bee.speciesJupiter",
+    b = "gregtech.bee.speciesTitanium",
+    chance = 15.0,
+    cond = {
+     "该突变需要木卫三地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Ganymede",
+    },
+   },
+  },
+  ["gregtech.bee.speciesGlowstone"] = {
+   {
+    a = "gregtech.bee.speciesRedstone",
+    b = "gregtech.bee.speciesGold",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesGold"] = {
+   {
+    a = "gregtech.bee.speciesLead",
+    b = "gregtech.bee.speciesCopper",
+    chance = 13.0,
+    cond = {
+     "该突变需要金块作为蜂箱的基石才可发生。",
+     "该突变仅在温度为炙热时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesHaumea"] = {
+   {
+    a = "gregtech.bee.speciesPluto",
+    b = "gregtech.bee.speciesNaquadah",
+    chance = 3.5,
+    cond = {
+     "该突变需要妊神星地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Haumea",
+    },
+   },
+  },
+  ["gregtech.bee.speciesHelium"] = {
+   {
+    a = "magicbees.speciesWatery",
+    b = "gregtech.bee.speciesEnddust",
+    chance = 10.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesHydra"] = {
+   {
+    a = "gregtech.bee.speciesLich",
+    b = "magicbees.speciesTCFire",
+    chance = 6.0,
+    cond = {
+     "需要生物群系 Undergarden",
+    },
+   },
+  },
+  ["gregtech.bee.speciesHydrogen"] = {
+   {
+    a = "gregtech.bee.speciesOxygen",
+    b = "magicbees.speciesWatery",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesIndium"] = {
+   {
+    a = "gregtech.bee.speciesSilver",
+    b = "gregtech.bee.speciesOsmium",
+    chance = 1.0,
+    cond = {
+     "该突变需要奥金块作为蜂箱的基石才可发生。",
+     "需要维度 Bedrock",
+    },
+   },
+   {
+    a = "gregtech.bee.speciesLead",
+    b = "gregtech.bee.speciesOsmium",
+    chance = 1.0,
+    cond = {
+     "该突变需要铟块作为蜂箱的基石才可发生。",
+     "需要维度 Venus",
+    },
+   },
+  },
+  ["gregtech.bee.speciesInfinity"] = {
+   {
+    a = "gregtech.bee.speciesInfinitycatalyst",
+    b = "gregtech.bee.speciesCosmicneutronium",
+    chance = 0.10000000149012,
+    cond = {
+     "该突变需要无尽箱子作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesInfinitycatalyst"] = {
+   {
+    a = "gregtech.bee.speciesDob",
+    b = "gregtech.bee.speciesCosmicneutronium",
+    chance = 0.30000001192093,
+    cond = {
+     "该突变需要无尽之块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesInfusedgold"] = {
+   {
+    a = "gregtech.bee.speciesGold",
+    b = "gregtech.bee.speciesHaumea",
+    chance = 5.0,
+    cond = {
+     "该突变需要注魔金块作为蜂箱的基石才可发生。",
+     "需要维度 Haumea",
+    },
+   },
+  },
+  ["gregtech.bee.speciesIo"] = {
+   {
+    a = "gregtech.bee.speciesJupiter",
+    b = "extrabees.species.volcanic",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为地狱时发生。",
+     "该突变需要木卫一地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 IO",
+    },
+   },
+  },
+  ["gregtech.bee.speciesIridium"] = {
+   {
+    a = "gregtech.bee.speciesTungsten",
+    b = "gregtech.bee.speciesPlatinum",
+    chance = 5.0,
+    cond = {
+     "该突变需要铱块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesIron"] = {
+   {
+    a = "gregtech.bee.speciesTin",
+    b = "gregtech.bee.speciesCopper",
+    chance = 13.0,
+    cond = {
+     "该突变需要铁块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesJaegermeister"] = {
+   {
+    a = "gregtech.bee.speciesInfinitycatalyst",
+    b = "gregtech.bee.speciesNaquadria",
+    chance = 5.0,
+    cond = {
+     "该突变需要gt.oreprefix.时空框架作为蜂箱的基石才可发生。",
+     "需要维度 Deep Dark",
+    },
+   },
+  },
+  ["gregtech.bee.speciesJupiter"] = {
+   {
+    a = "gregtech.bee.speciesMars",
+    b = "gregtech.bee.speciesDesh",
+    chance = 15.0,
+    cond = {
+     "该突变需要深铅块作为蜂箱的基石才可发生。",
+     "需要维度 Asteroids",
+    },
+   },
+  },
+  ["gregtech.bee.speciesKevlar"] = {
+   {
+    a = "gregtech.bee.speciesOil",
+    b = "gregtech.bee.speciesInfinitycatalyst",
+    chance = 4.0,
+    cond = {
+     "该突变需要史诗元素聚合者作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesKrypton"] = {
+   {
+    a = "gregtech.bee.speciesNeon",
+    b = "gregtech.bee.speciesUrghast",
+    chance = 4.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesLapis"] = {
+   {
+    a = "forestry.speciesDemonic",
+    b = "forestry.speciesImperial",
+    chance = 10.0,
+    cond = {
+     "该突变需要青金石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesLapotron"] = {
+   {
+    a = "gregtech.bee.speciesLapis",
+    b = "gregtech.bee.speciesEnergy",
+    chance = 6.0,
+    cond = {
+     "该突变需要青金石块作为蜂箱的基石才可发生。",
+     "该突变仅在温度为严寒时发生。",
+     "需要维度 Moon",
+    },
+   },
+  },
+  ["gregtech.bee.speciesLead"] = {
+   {
+    a = "gregtech.bee.speciesCoal",
+    b = "gregtech.bee.speciesCopper",
+    chance = 13.0,
+    cond = {
+     "该突变需要铅块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesLedox"] = {
+   {
+    a = "gregtech.bee.speciesCallisto",
+    b = "gregtech.bee.speciesLead",
+    chance = 7.0,
+    cond = {
+     "该突变需要深铅块作为蜂箱的基石才可发生。",
+     "需要维度 Europa",
+    },
+   },
+  },
+  ["gregtech.bee.speciesLich"] = {
+   {
+    a = "magicbees.speciesSupernatural",
+    b = "gregtech.bee.speciesNaga",
+    chance = 7.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesLithium"] = {
+   {
+    a = "gregtech.bee.speciesSalty",
+    b = "gregtech.bee.speciesAluminium",
+    chance = 5.0,
+    cond = {
+     "该突变需要锂框架作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesLutetium"] = {
+   {
+    a = "gregtech.bee.speciesThorium",
+    b = "extrabees.species.rotten",
+    chance = 1.0,
+    cond = {
+     "该突变需要镥块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMachinist"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "forestry.speciesImperial",
+    chance = 1.0,
+    cond = {
+     "Needs a running GT Machine below to breed",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMakemake"] = {
+   {
+    a = "gregtech.bee.speciesPluto",
+    b = "gregtech.bee.speciesNaquadria",
+    chance = 3.5,
+    cond = {
+     "该突变需要鸟神星地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 MakeMake",
+    },
+   },
+  },
+  ["gregtech.bee.speciesManasteel"] = {
+   {
+    a = "magicbees.speciesBotAlfheim",
+    b = "gregtech.bee.speciesSteel",
+    chance = 15.0,
+    cond = {
+     "该突变需要魔力钢块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesManganese"] = {
+   {
+    a = "gregtech.bee.speciesTitanium",
+    b = "gregtech.bee.speciesAluminium",
+    chance = 5.0,
+    cond = {
+     "该突变需要锰块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMars"] = {
+   {
+    a = "gregtech.bee.speciesMoon",
+    b = "gregtech.bee.speciesIron",
+    chance = 20.0,
+    cond = {
+     "该突变需要火星地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Mars",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMercury"] = {
+   {
+    a = "gregtech.bee.speciesJupiter",
+    b = "gregtech.bee.speciesTungsten",
+    chance = 12.5,
+    cond = {
+     "该突变需要水星地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Mercury",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMeteoriciron"] = {
+   {
+    a = "gregtech.bee.speciesSpace",
+    b = "gregtech.bee.speciesIron",
+    chance = 9.0,
+    cond = {
+     "该突变需要陨铁块作为蜂箱的基石才可发生。",
+     "需要维度 Moon",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMica"] = {
+   {
+    a = "gregtech.bee.speciesPeat",
+    b = "magicbees.speciesSilicon",
+    chance = 15.0,
+    cond = {
+     "该突变需要白铜线圈方块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMiranda"] = {
+   {
+    a = "gregtech.bee.speciesUranus",
+    b = "gregtech.bee.speciesTin",
+    chance = 10.0,
+    cond = {
+     "该突变需要天卫五地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Miranda",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMithril"] = {
+   {
+    a = "gregtech.bee.speciesIo",
+    b = "gregtech.bee.speciesPlatinum",
+    chance = 7.0,
+    cond = {
+     "该突变需要秘银块作为蜂箱的基石才可发生。",
+     "需要维度 IO",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMmm"] = {
+   {
+    a = "gregtech.bee.speciesManasteel",
+    b = "gregtech.bee.speciesMachinist",
+    chance = 1.0,
+    cond = {
+     "该突变需要魔力钻石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMoon"] = {
+   {
+    a = "gregtech.bee.speciesSpace",
+    b = "gregtech.bee.speciesClay",
+    chance = 25.0,
+    cond = {
+     "该突变需要月球石头作为蜂箱的基石才可发生。",
+     "需要维度 Moon",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMysteriouscrystal"] = {
+   {
+    a = "gregtech.bee.speciesEnceladus",
+    b = "gregtech.bee.speciesEmerald",
+    chance = 3.0,
+    cond = {
+     "该突变需要神秘水晶块作为蜂箱的基石才可发生。",
+     "需要维度 Enceladus",
+    },
+   },
+  },
+  ["gregtech.bee.speciesMytryl"] = {
+   {
+    a = "gregtech.bee.speciesIo",
+    b = "gregtech.bee.speciesMithril",
+    chance = 6.0,
+    cond = {
+     "该突变需要深空秘银块作为蜂箱的基石才可发生。",
+     "需要维度 IO",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNaga"] = {
+   {
+    a = "magicbees.speciesEldritch",
+    b = "forestry.speciesImperial",
+    chance = 8.0,
+    cond = {
+     "该突变仅在湿度为潮湿时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNaquadah"] = {
+   {
+    a = "gregtech.bee.speciesPlutonium",
+    b = "gregtech.bee.speciesIridium",
+    chance = 3.0,
+    cond = {
+     "该突变需要硅岩块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNaquadria"] = {
+   {
+    a = "gregtech.bee.speciesPlutonium",
+    b = "gregtech.bee.speciesIridium",
+    chance = 0.80000001192093,
+    cond = {
+     "该突变需要超能硅岩块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNeodymium"] = {
+   {
+    a = "gregtech.bee.speciesRareearth",
+    b = "gregtech.bee.speciesIron",
+    chance = 10.0,
+    cond = {
+     "该突变需要钕块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNeon"] = {
+   {
+    a = "gregtech.bee.speciesArgon",
+    b = "gregtech.bee.speciesHydra",
+    chance = 6.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNeptune"] = {
+   {
+    a = "gregtech.bee.speciesUranus",
+    b = "gregtech.bee.speciesOriharukon",
+    chance = 7.0,
+    cond = {
+     "该突变需要神秘水晶块作为蜂箱的基石才可发生。",
+     "需要维度 Asteroids",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNetherite"] = {
+   {
+    a = "forestry.speciesDemonic",
+    b = "gregtech.bee.speciesDiamond",
+    chance = 3.0,
+    cond = {
+     "该突变仅在温度为地狱时发生。",
+     "该突变需要地狱金属块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNethershard"] = {
+   {
+    a = "gregtech.bee.speciesChaos",
+    b = "gregtech.bee.speciesFire",
+    chance = 15.0,
+    cond = {
+     "该突变需要下界之星块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNeutronium"] = {
+   {
+    a = "gregtech.bee.speciesNaquadria",
+    b = "gregtech.bee.speciesAmericium",
+    chance = 1.0,
+    cond = {
+     "该突变需要中子块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNickel"] = {
+   {
+    a = "gregtech.bee.speciesIron",
+    b = "gregtech.bee.speciesCopper",
+    chance = 13.0,
+    cond = {
+     "该突变需要镍块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesNitrogen"] = {
+   {
+    a = "gregtech.bee.speciesOxygen",
+    b = "gregtech.bee.speciesHydrogen",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesOberon"] = {
+   {
+    a = "gregtech.bee.speciesUranus",
+    b = "gregtech.bee.speciesIridium",
+    chance = 10.0,
+    cond = {
+     "该突变需要天卫四地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Oberon",
+    },
+   },
+  },
+  ["gregtech.bee.speciesOil"] = {
+   {
+    a = "gregtech.bee.speciesCoal",
+    b = "gregtech.bee.speciesStickyresin",
+    chance = 4.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesOlivine"] = {
+   {
+    a = "gregtech.bee.speciesCertus",
+    b = "forestry.speciesEnded",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesOrder"] = {
+   {
+    a = "gregtech.bee.speciesEarth",
+    b = "gregtech.bee.speciesFire",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+     "该突变需要秩序魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesOriharukon"] = {
+   {
+    a = "gregtech.bee.speciesLead",
+    b = "gregtech.bee.speciesOberon",
+    chance = 5.0,
+    cond = {
+     "该突变需要装饰奥利哈钢块作为蜂箱的基石才可发生。",
+     "需要维度 Oberon",
+    },
+   },
+  },
+  ["gregtech.bee.speciesOsmium"] = {
+   {
+    a = "gregtech.bee.speciesTungsten",
+    b = "gregtech.bee.speciesPlatinum",
+    chance = 5.0,
+    cond = {
+     "该突变需要锇块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesOxygen"] = {
+   {
+    a = "gregtech.bee.speciesHelium",
+    b = "gregtech.bee.speciesDragonessence",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesPeat"] = {
+   {
+    a = "forestry.speciesRural",
+    b = "gregtech.bee.speciesClay",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesPhobos"] = {
+   {
+    a = "gregtech.bee.speciesMars",
+    b = "gregtech.bee.speciesMoon",
+    chance = 20.0,
+    cond = {
+     "该突变需要火卫一石头作为蜂箱的基石才可发生。",
+     "需要维度 Phobos",
+    },
+   },
+  },
+  ["gregtech.bee.speciesPhosphorus"] = {
+   {
+    a = "gregtech.bee.speciesApatite",
+    b = "gregtech.bee.speciesAsh",
+    chance = 12.0,
+    cond = {
+     "该突变仅在温度为炙热时发生。",
+     "该突变需要磷酸三钙块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesPlatinum"] = {
+   {
+    a = "gregtech.bee.speciesDiamond",
+    b = "gregtech.bee.speciesChrome",
+    chance = 5.0,
+    cond = {
+     "该突变需要铂块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesPluto"] = {
+   {
+    a = "gregtech.bee.speciesNeptune",
+    b = "gregtech.bee.speciesPlutonium",
+    chance = 5.0,
+    cond = {
+     "该突变需要冥王星地表冰作为蜂箱的基石才可发生。",
+     "需要维度 Pluto",
+    },
+   },
+  },
+  ["gregtech.bee.speciesPlutonium"] = {
+   {
+    a = "gregtech.bee.speciesUranium",
+    b = "gregtech.bee.speciesEmerald",
+    chance = 3.0,
+    cond = {
+     "该突变需要钚-239块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesPrismatic"] = {
+   {
+    a = "gregtech.bee.speciesCertus",
+    b = "extrabees.species.ocean",
+    chance = 10.0,
+    cond = {
+     "该突变仅在湿度为潮湿时发生。",
+     "该突变需要海晶石作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesProteus"] = {
+   {
+    a = "gregtech.bee.speciesNeptune",
+    b = "gregtech.bee.speciesCopper",
+    chance = 7.0,
+    cond = {
+     "该突变需要海卫八地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Proteus",
+    },
+   },
+  },
+  ["gregtech.bee.speciesPulsatingiron"] = {
+   {
+    a = "gregtech.bee.speciesRedalloy",
+    b = "forestry.speciesEnded",
+    chance = 9.0,
+    cond = {
+     "该突变需要脉冲铁块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesPyrotheum"] = {
+   {
+    a = "gregtech.bee.speciesRedstone",
+    b = "gregtech.bee.speciesEnergy",
+    chance = 4.0,
+    cond = {
+     "该突变仅在温度为地狱时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesQuantium"] = {
+   {
+    a = "gregtech.bee.speciesVenus",
+    b = "gregtech.bee.speciesOsmium",
+    chance = 6.0,
+    cond = {
+     "该突变需要量子块作为蜂箱的基石才可发生。",
+     "需要维度 Venus",
+    },
+   },
+  },
+  ["gregtech.bee.speciesQuicksilver"] = {
+   {
+    a = "gregtech.bee.speciesThaumiumdust",
+    b = "gregtech.bee.speciesSilver",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesRareearth"] = {
+   {
+    a = "gregtech.bee.speciesFluorine",
+    b = "gregtech.bee.speciesRedstone",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesRedalloy"] = {
+   {
+    a = "gregtech.bee.speciesCopper",
+    b = "gregtech.bee.speciesRedstone",
+    chance = 10.0,
+    cond = {
+     "该突变需要红色合金块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesRedgarnet"] = {
+   {
+    a = "gregtech.bee.speciesDiamond",
+    b = "gregtech.bee.speciesRuby",
+    chance = 4.0,
+    cond = {
+     "该突变需要红石榴石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesRedstone"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "forestry.speciesDemonic",
+    chance = 10.0,
+    cond = {
+     "该突变需要红石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesRedstonealloy"] = {
+   {
+    a = "gregtech.bee.speciesRedstone",
+    b = "gregtech.bee.speciesRedalloy",
+    chance = 8.0,
+    cond = {
+     "该突变需要红石合金块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesRuby"] = {
+   {
+    a = "gregtech.bee.speciesRedstone",
+    b = "gregtech.bee.speciesDiamond",
+    chance = 5.0,
+    cond = {
+     "该突变需要红宝石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesRune"] = {
+   {
+    a = "gregtech.bee.speciesDragonessence",
+    b = "gregtech.bee.speciesStardust",
+    chance = 2.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要高级末影箱子作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSalismundus"] = {
+   {
+    a = "gregtech.bee.speciesThaumiumdust",
+    b = "gregtech.bee.speciesThaumiumshard",
+    chance = 8.0,
+    cond = {
+     "需要生物群系 Magical Forest",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSalty"] = {
+   {
+    a = "gregtech.bee.speciesClay",
+    b = "gregtech.bee.speciesAluminium",
+    chance = 5.0,
+    cond = {
+     "该突变需要盐块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSandwich"] = {
+   {
+    a = "forestry.speciesAgrarian",
+    b = "magicbees.speciesTCBatty",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesSapphire"] = {
+   {
+    a = "gregtech.bee.speciesCertus",
+    b = "gregtech.bee.speciesLapis",
+    chance = 5.0,
+    cond = {
+     "该突变需要蓝宝石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSaturn"] = {
+   {
+    a = "gregtech.bee.speciesJupiter",
+    b = "gregtech.bee.speciesLedox",
+    chance = 12.5,
+    cond = {
+     "该突变需要量子块作为蜂箱的基石才可发生。",
+     "需要维度 Asteroids",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSeaweed"] = {
+   {
+    a = "gregtech.bee.speciesTceti",
+    b = "gregtech.bee.speciesTcetie",
+    chance = 2.5,
+    cond = {
+     "该突变需要鲸鱼座T星E地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 tCeti E",
+    },
+   },
+  },
+  ["gregtech.bee.speciesShadowmetal"] = {
+   {
+    a = "magicbees.speciesTCChaos",
+    b = "magicbees.speciesTCVoid",
+    chance = 6.0,
+    cond = {
+     "该突变需要暗影金属块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSilver"] = {
+   {
+    a = "gregtech.bee.speciesLead",
+    b = "gregtech.bee.speciesTin",
+    chance = 10.0,
+    cond = {
+     "该突变需要银块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSilverfish"] = {
+   {
+    a = "gregtech.bee.speciesEctoplasma",
+    b = "gregtech.bee.speciesStardust",
+    chance = 5.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要末影黏浆作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSlimeball"] = {
+   {
+    a = "forestry.speciesMarshy",
+    b = "gregtech.bee.speciesClay",
+    chance = 7.0,
+    cond = {
+     "该突变需要绿色凝固史莱姆块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSnowqueen"] = {
+   {
+    a = "gregtech.bee.speciesUrghast",
+    b = "gregtech.bee.speciesSalismundus",
+    chance = 4.0,
+    cond = {
+     "该突变需要世界盐块作为蜂箱的基石才可发生。",
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSpace"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "forestry.speciesHeroic",
+    chance = 10.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSparkeling"] = {
+   {
+    a = "magicbees.speciesWithering",
+    b = "magicbees.speciesDraconic",
+    chance = 1.0,
+    cond = {
+     "该突变需要下界之星块作为蜂箱的基石才可发生。",
+     "需要生物群系 END Biome",
+    },
+   },
+  },
+  ["gregtech.bee.speciesStainlesssteel"] = {
+   {
+    a = "gregtech.bee.speciesChrome",
+    b = "gregtech.bee.speciesSteel",
+    chance = 9.0,
+    cond = {
+     "该突变需要不锈钢块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesStardust"] = {
+   {
+    a = "forestry.speciesEnded",
+    b = "gregtech.bee.speciesZinc",
+    chance = 8.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要星尘矿石作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSteel"] = {
+   {
+    a = "gregtech.bee.speciesIron",
+    b = "gregtech.bee.speciesCoal",
+    chance = 10.0,
+    cond = {
+     "该突变需要钢块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesStickyresin"] = {
+   {
+    a = "gregtech.bee.speciesSlimeball",
+    b = "gregtech.bee.speciesPeat",
+    chance = 15.0,
+    cond = {
+     "该突变需要橡胶树原木作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesSulfur"] = {
+   {
+    a = "gregtech.bee.speciesAsh",
+    b = "gregtech.bee.speciesPeat",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesSunnarium"] = {
+   {
+    a = "gregtech.bee.speciesGlowstone",
+    b = "gregtech.bee.speciesGold",
+    chance = 5.0,
+    cond = {
+     "该突变需要超导线圈方块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTainted"] = {
+   {
+    a = "gregtech.bee.speciesThaumiumdust",
+    b = "gregtech.bee.speciesThaumiumshard",
+    chance = 7.0,
+    cond = {
+     "需要生物群系 Tainted Land",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTceti"] = {
+   {
+    a = "gregtech.bee.speciesMakemake",
+    b = "gregtech.bee.speciesHaumea",
+    chance = 2.5,
+    cond = {
+     "该突变需要鲸鱼座T星E地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Kuiper Belt",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTcetie"] = {
+   {
+    a = "gregtech.bee.speciesTceti",
+    b = "magicbees.speciesTCWater",
+    chance = 2.5,
+    cond = {
+     "该突变需要鲸鱼座T星E地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 tCeti E",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTea"] = {
+   {
+    a = "gregtech.bee.speciesFertilizer",
+    b = "gregtech.bee.speciesAsh",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesTerrasteel"] = {
+   {
+    a = "gregtech.bee.speciesElven",
+    b = "gregtech.bee.speciesShadowmetal",
+    chance = 5.0,
+    cond = {
+     "该突变需要泰拉钢块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesThauminite"] = {
+   {
+    a = "magicbees.speciesTCOrder",
+    b = "gregtech.bee.speciesThaumiumdust",
+    chance = 8.0,
+    cond = {
+     "该突变需要秘晶块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesThaumiumdust"] = {
+   {
+    a = "magicbees.speciesTCFire",
+    b = "forestry.speciesEdenic",
+    chance = 10.0,
+    cond = {
+     "该突变需要神秘块作为蜂箱的基石才可发生。",
+     "需要生物群系 Magical Forest",
+    },
+   },
+  },
+  ["gregtech.bee.speciesThaumiumshard"] = {
+   {
+    a = "gregtech.bee.speciesThaumiumdust",
+    b = "magicbees.speciesTCWater",
+    chance = 10.0,
+    cond = {
+     "需要生物群系 Magical Forest",
+    },
+   },
+  },
+  ["gregtech.bee.speciesThorium"] = {
+   {
+    a = "gregtech.bee.speciesCoal",
+    b = "gregtech.bee.speciesUranium",
+    chance = 3.0,
+    cond = {
+     "该突变需要钍块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTin"] = {
+   {
+    a = "gregtech.bee.speciesClay",
+    b = "forestry.speciesDiligent",
+    chance = 13.0,
+    cond = {
+     "该突变需要锡块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTitan"] = {
+   {
+    a = "gregtech.bee.speciesSaturn",
+    b = "gregtech.bee.speciesNickel",
+    chance = 12.5,
+    cond = {
+     "该突变需要土卫六地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Titan",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTitanium"] = {
+   {
+    a = "gregtech.bee.speciesRedstone",
+    b = "gregtech.bee.speciesAluminium",
+    chance = 5.0,
+    cond = {
+     "该突变需要钛块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTrinium"] = {
+   {
+    a = "gregtech.bee.speciesEnceladus",
+    b = "gregtech.bee.speciesIridium",
+    chance = 4.0,
+    cond = {
+     "该突变需要三元金属块作为蜂箱的基石才可发生。",
+     "需要维度 Enceladus",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTriton"] = {
+   {
+    a = "gregtech.bee.speciesNeptune",
+    b = "gregtech.bee.speciesGold",
+    chance = 7.0,
+    cond = {
+     "该突变需要海卫一地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Triton",
+    },
+   },
+  },
+  ["gregtech.bee.speciesTungsten"] = {
+   {
+    a = "forestry.speciesHeroic",
+    b = "gregtech.bee.speciesManganese",
+    chance = 5.0,
+    cond = {
+     "该突变需要钨块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesUnknownwater"] = {
+   {
+    a = "gregtech.bee.speciesInfinitycatalyst",
+    b = "gregtech.bee.speciesMysteriouscrystal",
+    chance = 5.0,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesUranium"] = {
+   {
+    a = "forestry.speciesAvenging",
+    b = "gregtech.bee.speciesPlatinum",
+    chance = 3.0,
+    cond = {
+     "该突变需要铀-238块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesUranus"] = {
+   {
+    a = "gregtech.bee.speciesSaturn",
+    b = "gregtech.bee.speciesTrinium",
+    chance = 10.0,
+    cond = {
+     "该突变需要装饰奥利哈钢块作为蜂箱的基石才可发生。",
+     "需要维度 Asteroids",
+    },
+   },
+  },
+  ["gregtech.bee.speciesUrghast"] = {
+   {
+    a = "gregtech.bee.speciesHydra",
+    b = "gregtech.bee.speciesThaumiumdust",
+    chance = 5.0,
+    cond = {
+     "该突变需要神秘块作为蜂箱的基石才可发生。",
+     "该突变仅在温度为地狱时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesVega"] = {
+   {
+    a = "gregtech.bee.speciesMakemake",
+    b = "gregtech.bee.speciesNaquadah",
+    chance = 2.0,
+    cond = {
+     "该突变需要织女一B地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Kuiper Belt",
+    },
+   },
+  },
+  ["gregtech.bee.speciesVegab"] = {
+   {
+    a = "gregtech.bee.speciesVega",
+    b = "gregtech.bee.speciesNaquadria",
+    chance = 2.0,
+    cond = {
+     "该突变需要织女一B地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 VegaB",
+    },
+   },
+  },
+  ["gregtech.bee.speciesVenus"] = {
+   {
+    a = "gregtech.bee.speciesJupiter",
+    b = "gregtech.bee.speciesMithril",
+    chance = 12.5,
+    cond = {
+     "该突变需要金星地表岩石作为蜂箱的基石才可发生。",
+     "需要维度 Venus",
+    },
+   },
+  },
+  ["gregtech.bee.speciesVibrantalloy"] = {
+   {
+    a = "gregtech.bee.speciesEnergeticalloy",
+    b = "forestry.speciesPhantasmal",
+    chance = 6.0,
+    cond = {
+     "该突变需要脉冲合金块作为蜂箱的基石才可发生。",
+     "该突变会在温度处于炙热和地狱之间时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesWalrus"] = {
+   {
+    a = "magicbees.speciesWatery",
+    b = "magicbees.speciesCatty",
+    chance = 22.5,
+    cond = {
+    },
+   },
+  },
+  ["gregtech.bee.speciesWater"] = {
+   {
+    a = "gregtech.bee.speciesFire",
+    b = "gregtech.bee.speciesAir",
+    chance = 15.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+     "该突变需要水之魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesXenon"] = {
+   {
+    a = "gregtech.bee.speciesKrypton",
+    b = "gregtech.bee.speciesSnowqueen",
+    chance = 2.0,
+    cond = {
+     "该突变仅在温度为严寒时发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesYellowgarnet"] = {
+   {
+    a = "gregtech.bee.speciesEmerald",
+    b = "gregtech.bee.speciesRedgarnet",
+    chance = 3.0,
+    cond = {
+     "该突变需要黄石榴石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gregtech.bee.speciesZinc"] = {
+   {
+    a = "gregtech.bee.speciesIron",
+    b = "gregtech.bee.speciesTin",
+    chance = 13.0,
+    cond = {
+     "该突变需要锌块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["gtpp.bee.speciesDragon Blood"] = {
+   {
+    a = "gregtech.bee.speciesDragonessence",
+    b = "gregtech.bee.speciesNeutronium",
+    chance = 2.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变需要龙血块作为蜂箱的基石才可发生。",
+     "需要维度 End",
+    },
+   },
+  },
+  ["gtpp.bee.speciesForce"] = {
+   {
+    a = "gregtech.bee.speciesSteel",
+    b = "gregtech.bee.speciesGold",
+    chance = 10.0,
+    cond = {
+     "该突变仅在湿度为干旱时发生。",
+     "该突变只可能在hot生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesAESkystone"] = {
+   {
+    a = "magicbees.speciesEarthen",
+    b = "magicbees.speciesWindy",
+    chance = 20.0,
+    cond = {
+     "该突变需要陨石作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesAbandoned"] = {
+   {
+    a = "magicbees.speciesOblivion",
+    b = "magicbees.speciesNameless",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesAluminum"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "forestry.speciesCultivated",
+    chance = 10.0,
+    cond = {
+     "该突变需要铝块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesApatite"] = {
+   {
+    a = "forestry.speciesRural",
+    b = "magicbees.speciesCopper",
+    chance = 12.0,
+    cond = {
+     "该突变需要磷灰石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesArcane"] = {
+   {
+    a = "magicbees.speciesEsoteric",
+    b = "magicbees.speciesMysterious",
+    chance = 8.0,
+    cond = {
+     "在 凸娥眉月 和 盈凸月 之间更容易成功。",
+    },
+   },
+  },
+  ["magicbees.speciesArdite"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "magicbees.speciesInfernal",
+    chance = 9.0,
+    cond = {
+     "该突变需要阿迪特块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesAware"] = {
+   {
+    a = "magicbees.speciesEthereal",
+    b = "magicbees.speciesAttuned",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesBigBad"] = {
+   {
+    a = "magicbees.speciesSkulking",
+    b = "magicbees.speciesMysterious",
+    chance = 7.0,
+    cond = {
+     "月相为满月",
+    },
+   },
+  },
+  ["magicbees.speciesBotBlossom"] = {
+   {
+    a = "magicbees.speciesBotBotanic",
+    b = "magicbees.speciesEarthen",
+    chance = 12.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesBotDreaming"] = {
+   {
+    a = "magicbees.speciesWindy",
+    b = "magicbees.speciesBotSomnolent",
+    chance = 8.0,
+    cond = {
+     "该突变仅在夜晚时发生。",
+    },
+   },
+  },
+  ["magicbees.speciesBotFloral"] = {
+   {
+    a = "magicbees.speciesBotBotanic",
+    b = "magicbees.speciesBotBlossom",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesBotRooted"] = {
+   {
+    a = "magicbees.speciesEldritch",
+    b = "forestry.speciesForest",
+    chance = 15.0,
+    cond = {
+     "该突变需要活木作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesBotSomnolent"] = {
+   {
+    a = "magicbees.speciesBotRooted",
+    b = "magicbees.speciesWatery",
+    chance = 16.0,
+    cond = {
+     "该突变仅在夜晚时发生。",
+    },
+   },
+  },
+  ["magicbees.speciesCatty"] = {
+   {
+    a = "magicbees.speciesTCChicken",
+    b = "magicbees.speciesSpidery",
+    chance = 15.0,
+    cond = {
+     "该突变只可能在jungle生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesCertus"] = {
+   {
+    a = "magicbees.speciesSilicon",
+    b = "magicbees.speciesAESkystone",
+    chance = 13.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesCharmed"] = {
+   {
+    a = "forestry.speciesCultivated",
+    b = "magicbees.speciesEldritch",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesCobalt"] = {
+   {
+    a = "forestry.speciesImperial",
+    b = "magicbees.speciesInfernal",
+    chance = 11.0,
+    cond = {
+     "该突变需要钴块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesCopper"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "forestry.speciesMeadows",
+    chance = 12.0,
+    cond = {
+     "该突变需要铜块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesCrumbling"] = {
+   {
+    a = "magicbees.speciesUnusual",
+    b = "magicbees.speciesMutable",
+    chance = 9.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesDiamond"] = {
+   {
+    a = "forestry.speciesAustere",
+    b = "magicbees.speciesGold",
+    chance = 7.0,
+    cond = {
+     "该突变需要钻石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesDoctoral"] = {
+   {
+    a = "magicbees.speciesTimely",
+    b = "magicbees.speciesLordly",
+    chance = 7.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesDraconic"] = {
+   {
+    a = "forestry.speciesImperial",
+    b = "magicbees.speciesAbandoned",
+    chance = 6.0,
+    cond = {
+     "该突变只可能在end生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesEarthen"] = {
+   {
+    a = "magicbees.speciesSupernatural",
+    b = "magicbees.speciesEthereal",
+    chance = 14.0,
+    cond = {
+     "该突变需要砖块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesEldritch"] = {
+   {
+    a = "magicbees.speciesAttuned",
+    b = "forestry.speciesCultivated",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesSorcerous",
+    b = "forestry.speciesCultivated",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesMystical",
+    b = "forestry.speciesCultivated",
+    chance = 12.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesUnusual",
+    b = "forestry.speciesCultivated",
+    chance = 12.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesEmerald"] = {
+   {
+    a = "forestry.speciesAustere",
+    b = "magicbees.speciesSilver",
+    chance = 6.0,
+    cond = {
+     "该突变需要绿宝石块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesEnchanted"] = {
+   {
+    a = "magicbees.speciesEldritch",
+    b = "magicbees.speciesCharmed",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesEsoteric"] = {
+   {
+    a = "forestry.speciesCultivated",
+    b = "magicbees.speciesEldritch",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesEthereal"] = {
+   {
+    a = "magicbees.speciesArcane",
+    b = "magicbees.speciesSupernatural",
+    chance = 7.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesFirey"] = {
+   {
+    a = "magicbees.speciesSupernatural",
+    b = "magicbees.speciesEthereal",
+    chance = 14.0,
+    cond = {
+     "该突变需要岩浆作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesFluix"] = {
+   {
+    a = "magicbees.speciesCertus",
+    b = "magicbees.speciesAESkystone",
+    chance = 17.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesForlorn"] = {
+   {
+    a = "magicbees.speciesNameless",
+    b = "magicbees.speciesAbandoned",
+    chance = 6.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesGhastly"] = {
+   {
+    a = "magicbees.speciesTCBatty",
+    b = "magicbees.speciesEthereal",
+    chance = 9.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesGold"] = {
+   {
+    a = "forestry.speciesImperial",
+    b = "magicbees.speciesLead",
+    chance = 8.0,
+    cond = {
+     "该突变需要金块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesHateful"] = {
+   {
+    a = "magicbees.speciesInfernal",
+    b = "magicbees.speciesEldritch",
+    chance = 9.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesHorse"] = {
+   {
+    a = "magicbees.speciesTCBeef",
+    b = "magicbees.speciesSheepish",
+    chance = 12.0,
+    cond = {
+     "该突变只可能在plains生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesInvisible"] = {
+   {
+    a = "magicbees.speciesMystical",
+    b = "magicbees.speciesMutable",
+    chance = 15.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesIron"] = {
+   {
+    a = "forestry.speciesCommon",
+    b = "forestry.speciesIndustrious",
+    chance = 12.0,
+    cond = {
+     "该突变需要铁块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesLead"] = {
+   {
+    a = "magicbees.speciesTin",
+    b = "forestry.speciesCommon",
+    chance = 10.0,
+    cond = {
+     "该突变需要铅块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesLordly"] = {
+   {
+    a = "forestry.speciesImperial",
+    b = "magicbees.speciesTimely",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesManyullyn"] = {
+   {
+    a = "magicbees.speciesArdite",
+    b = "magicbees.speciesCobalt",
+    chance = 9.0,
+    cond = {
+     "该突变需要玛玉灵块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesMutable"] = {
+   {
+    a = "magicbees.speciesUnusual",
+    b = "magicbees.speciesEldritch",
+    chance = 12.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesMysterious"] = {
+   {
+    a = "magicbees.speciesEldritch",
+    b = "magicbees.speciesEsoteric",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesNameless"] = {
+   {
+    a = "magicbees.speciesEthereal",
+    b = "magicbees.speciesOblivion",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesPupil"] = {
+   {
+    a = "forestry.speciesMonastic",
+    b = "magicbees.speciesArcane",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesSavant"] = {
+   {
+    a = "magicbees.speciesPupil",
+    b = "magicbees.speciesScholarly",
+    chance = 6.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesScholarly"] = {
+   {
+    a = "magicbees.speciesArcane",
+    b = "magicbees.speciesPupil",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesSheepish"] = {
+   {
+    a = "magicbees.speciesTCPork",
+    b = "magicbees.speciesSkulking",
+    chance = 13.0,
+    cond = {
+     "该突变只可能在plains生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesSilicon"] = {
+   {
+    a = "magicbees.speciesAESkystone",
+    b = "magicbees.speciesIron",
+    chance = 17.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesSilver"] = {
+   {
+    a = "forestry.speciesImperial",
+    b = "forestry.speciesModest",
+    chance = 8.0,
+    cond = {
+     "该突变需要银块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesSkulking"] = {
+   {
+    a = "forestry.speciesModest",
+    b = "magicbees.speciesEldritch",
+    chance = 12.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesSmouldering"] = {
+   {
+    a = "magicbees.speciesGhastly",
+    b = "magicbees.speciesHateful",
+    chance = 7.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesSoul"] = {
+   {
+    a = "magicbees.speciesAware",
+    b = "magicbees.speciesSpirit",
+    chance = 7.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesSpidery"] = {
+   {
+    a = "forestry.speciesTropical",
+    b = "magicbees.speciesSkulking",
+    chance = 10.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesSpirit"] = {
+   {
+    a = "magicbees.speciesAttuned",
+    b = "magicbees.speciesAware",
+    chance = 8.0,
+    cond = {
+    },
+   },
+   {
+    a = "magicbees.speciesEthereal",
+    b = "magicbees.speciesAware",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesSpiteful"] = {
+   {
+    a = "magicbees.speciesInfernal",
+    b = "magicbees.speciesHateful",
+    chance = 7.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesSupernatural"] = {
+   {
+    a = "magicbees.speciesCharmed",
+    b = "magicbees.speciesEnchanted",
+    chance = 8.0,
+    cond = {
+     "在 亏凸月 和 亏蛾眉月 之间更容易成功。",
+    },
+   },
+  },
+  ["magicbees.speciesTCAir"] = {
+   {
+    a = "magicbees.speciesWindy",
+    b = "magicbees.speciesWindy",
+    chance = 8.0,
+    cond = {
+     "该突变需要风之魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCBatty"] = {
+   {
+    a = "magicbees.speciesSkulking",
+    b = "magicbees.speciesWindy",
+    chance = 9.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesTCBeef"] = {
+   {
+    a = "forestry.speciesCommon",
+    b = "magicbees.speciesSkulking",
+    chance = 12.0,
+    cond = {
+     "该突变只可能在plains生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCBrainy"] = {
+   {
+    a = "magicbees.speciesSkulking",
+    b = "magicbees.speciesPupil",
+    chance = 9.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesTCChaos"] = {
+   {
+    a = "magicbees.speciesEthereal",
+    b = "magicbees.speciesSupernatural",
+    chance = 8.0,
+    cond = {
+     "该突变需要混沌魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCChicken"] = {
+   {
+    a = "forestry.speciesCommon",
+    b = "magicbees.speciesSkulking",
+    chance = 12.0,
+    cond = {
+     "该突变只可能在forest生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCEarth"] = {
+   {
+    a = "magicbees.speciesEarthen",
+    b = "magicbees.speciesEarthen",
+    chance = 8.0,
+    cond = {
+     "该突变需要地之魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCEmpowering"] = {
+   {
+    a = "magicbees.speciesTCVis",
+    b = "magicbees.speciesTCRejuvenating",
+    chance = 6.0,
+    cond = {
+     "在 满月 时更容易成功。",
+    },
+   },
+  },
+  ["magicbees.speciesTCEssentia"] = {
+   {
+    a = "magicbees.speciesTCOrder",
+    b = "magicbees.speciesTCChaos",
+    chance = 8.0,
+    cond = {
+     "该突变需要混沌魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCFire"] = {
+   {
+    a = "magicbees.speciesFirey",
+    b = "magicbees.speciesFirey",
+    chance = 8.0,
+    cond = {
+     "该突变需要火之魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCFlux"] = {
+   {
+    a = "magicbees.speciesTransmuting",
+    b = "magicbees.speciesTCEmpowering",
+    chance = 11.0,
+    cond = {
+     "月相为新月",
+    },
+   },
+  },
+  ["magicbees.speciesTCHungry"] = {
+   {
+    a = "magicbees.speciesBigBad",
+    b = "magicbees.speciesTCVis",
+    chance = 20.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesTCNexus"] = {
+   {
+    a = "magicbees.speciesTCRejuvenating",
+    b = "magicbees.speciesTCEmpowering",
+    chance = 10.0,
+    cond = {
+     "该突变只可能在magical生物群系中发生。",
+     "该突变需要灵气节点作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCOrder"] = {
+   {
+    a = "magicbees.speciesEthereal",
+    b = "magicbees.speciesArcane",
+    chance = 8.0,
+    cond = {
+     "该突变需要秩序魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCPork"] = {
+   {
+    a = "forestry.speciesCommon",
+    b = "magicbees.speciesSkulking",
+    chance = 12.0,
+    cond = {
+     "该突变只可能在mountain生物群系中发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCPure"] = {
+   {
+    a = "magicbees.speciesTransmuting",
+    b = "magicbees.speciesTCRejuvenating",
+    chance = 8.0,
+    cond = {
+     "该突变只可能在magical生物群系中发生。",
+     "月相为新月",
+    },
+   },
+  },
+  ["magicbees.speciesTCRejuvenating"] = {
+   {
+    a = "magicbees.speciesAttuned",
+    b = "magicbees.speciesTCVis",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesTCVis"] = {
+   {
+    a = "magicbees.speciesEthereal",
+    b = "magicbees.speciesInfernal",
+    chance = 9.0,
+    cond = {
+     "月相处于上弦月与下弦月之间时",
+    },
+   },
+  },
+  ["magicbees.speciesTCVoid"] = {
+   {
+    a = "magicbees.speciesIron",
+    b = "magicbees.speciesTCFlux",
+    chance = 5.0,
+    cond = {
+     "该突变只可能在magical生物群系中发生。",
+     "该突变仅在夜晚时发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCWater"] = {
+   {
+    a = "magicbees.speciesWatery",
+    b = "magicbees.speciesWatery",
+    chance = 8.0,
+    cond = {
+     "该突变需要水之魔晶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTCWispy"] = {
+   {
+    a = "magicbees.speciesEthereal",
+    b = "magicbees.speciesGhastly",
+    chance = 9.0,
+    cond = {
+     "月相处于亏蛾眉月与凸娥眉月之间时",
+    },
+   },
+  },
+  ["magicbees.speciesTimely"] = {
+   {
+    a = "forestry.speciesImperial",
+    b = "magicbees.speciesEthereal",
+    chance = 8.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesTin"] = {
+   {
+    a = "forestry.speciesIndustrious",
+    b = "forestry.speciesForest",
+    chance = 12.0,
+    cond = {
+     "该突变需要锡块作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesTransmuting"] = {
+   {
+    a = "magicbees.speciesUnusual",
+    b = "magicbees.speciesMutable",
+    chance = 9.0,
+    cond = {
+    },
+   },
+  },
+  ["magicbees.speciesWatery"] = {
+   {
+    a = "magicbees.speciesSupernatural",
+    b = "magicbees.speciesEthereal",
+    chance = 14.0,
+    cond = {
+     "该突变需要水作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesWindy"] = {
+   {
+    a = "magicbees.speciesSupernatural",
+    b = "magicbees.speciesEthereal",
+    chance = 14.0,
+    cond = {
+     "该突变需要橡树树叶作为蜂箱的基石才可发生。",
+    },
+   },
+  },
+  ["magicbees.speciesWithering"] = {
+   {
+    a = "forestry.speciesDemonic",
+    b = "magicbees.speciesSpiteful",
+    chance = 6.0,
+    cond = {
+     "该突变只可能在nether生物群系中发生。",
+    },
+   },
+  },
+ },
+ species = {
+  ["computronics.speciesScummy"] = {
+   humidity = "Damp",
+   name = "浮渣",
+   temperature = "Warm",
+  },
+  ["extrabees.species.abyss"] = {
+   humidity = "Arid",
+   name = "深渊",
+   temperature = "Hellish",
+  },
+  ["extrabees.species.acidic"] = {
+   humidity = "Damp",
+   name = "酸化",
+   temperature = "Warm",
+  },
+  ["extrabees.species.alcohol"] = {
+   humidity = "Normal",
+   name = "发酵",
+   temperature = "Normal",
+  },
+  ["extrabees.species.ancient"] = {
+   humidity = "Normal",
+   name = "古代",
+   temperature = "Normal",
+  },
+  ["extrabees.species.arid"] = {
+   humidity = "Arid",
+   name = "干旱",
+   temperature = "Hot",
+  },
+  ["extrabees.species.artic"] = {
+   humidity = "Normal",
+   name = "冻结",
+   temperature = "Icy",
+  },
+  ["extrabees.species.barren"] = {
+   humidity = "Arid",
+   name = "荒芜",
+   temperature = "Hot",
+  },
+  ["extrabees.species.basalt"] = {
+   humidity = "Arid",
+   name = "激怒",
+   temperature = "Hellish",
+  },
+  ["extrabees.species.black"] = {
+   humidity = "Normal",
+   name = "乌黑",
+   temperature = "Normal",
+  },
+  ["extrabees.species.blooming"] = {
+   humidity = "Normal",
+   name = "盛开",
+   temperature = "Normal",
+  },
+  ["extrabees.species.blue"] = {
+   humidity = "Normal",
+   name = "绀蓝",
+   temperature = "Normal",
+  },
+  ["extrabees.species.blutonium"] = {
+   humidity = "Normal",
+   name = "蓝钚",
+   temperature = "Normal",
+  },
+  ["extrabees.species.boggy"] = {
+   humidity = "Normal",
+   name = "泥淖",
+   temperature = "Normal",
+  },
+  ["extrabees.species.bone"] = {
+   humidity = "Arid",
+   name = "骷髅",
+   temperature = "Hot",
+  },
+  ["extrabees.species.brown"] = {
+   humidity = "Normal",
+   name = "墨棕",
+   temperature = "Normal",
+  },
+  ["extrabees.species.caustic"] = {
+   humidity = "Damp",
+   name = "苛性",
+   temperature = "Warm",
+  },
+  ["extrabees.species.celebratory"] = {
+   humidity = "Normal",
+   name = "普天同庆",
+   temperature = "Icy",
+  },
+  ["extrabees.species.chad"] = {
+   humidity = "Normal",
+   name = "Chad",
+   temperature = "Normal",
+  },
+  ["extrabees.species.coal"] = {
+   humidity = "Normal",
+   name = "化石",
+   temperature = "Normal",
+  },
+  ["extrabees.species.coffee"] = {
+   humidity = "Normal",
+   name = "咖啡",
+   temperature = "Normal",
+  },
+  ["extrabees.species.copper"] = {
+   humidity = "Normal",
+   name = "铜绿",
+   temperature = "Normal",
+  },
+  ["extrabees.species.corrosive"] = {
+   humidity = "Damp",
+   name = "腐蚀",
+   temperature = "Warm",
+  },
+  ["extrabees.species.creeper"] = {
+   humidity = "Arid",
+   name = "苦力怕",
+   temperature = "Hot",
+  },
+  ["extrabees.species.creosote"] = {
+   humidity = "Normal",
+   name = "柏油",
+   temperature = "Normal",
+  },
+  ["extrabees.species.cyan"] = {
+   humidity = "Normal",
+   name = "碧青",
+   temperature = "Normal",
+  },
+  ["extrabees.species.cyanite"] = {
+   humidity = "Normal",
+   name = "蓝晶",
+   temperature = "Normal",
+  },
+  ["extrabees.species.darkened"] = {
+   humidity = "Arid",
+   name = "黑暗",
+   temperature = "Hellish",
+  },
+  ["extrabees.species.decomposing"] = {
+   humidity = "Arid",
+   name = "分解",
+   temperature = "Hot",
+  },
+  ["extrabees.species.desolate"] = {
+   humidity = "Arid",
+   name = "荒凉",
+   temperature = "Hot",
+  },
+  ["extrabees.species.diamond"] = {
+   humidity = "Normal",
+   name = "金刚石",
+   temperature = "Normal",
+  },
+  ["extrabees.species.distilled"] = {
+   humidity = "Normal",
+   name = "分馏",
+   temperature = "Normal",
+  },
+  ["extrabees.species.ecstatic"] = {
+   humidity = "Normal",
+   name = "狂喜",
+   temperature = "Normal",
+  },
+  ["extrabees.species.emerald"] = {
+   humidity = "Normal",
+   name = "绿宝石",
+   temperature = "Normal",
+  },
+  ["extrabees.species.energetic"] = {
+   humidity = "Normal",
+   name = "活力十足",
+   temperature = "Normal",
+  },
+  ["extrabees.species.excited"] = {
+   humidity = "Normal",
+   name = "激动",
+   temperature = "Normal",
+  },
+  ["extrabees.species.farm"] = {
+   humidity = "Normal",
+   name = "农庄",
+   temperature = "Normal",
+  },
+  ["extrabees.species.freezing"] = {
+   humidity = "Normal",
+   name = "冰封",
+   temperature = "Icy",
+  },
+  ["extrabees.species.fruit"] = {
+   humidity = "Normal",
+   name = "水果",
+   temperature = "Normal",
+  },
+  ["extrabees.species.fuel"] = {
+   humidity = "Normal",
+   name = "精炼",
+   temperature = "Normal",
+  },
+  ["extrabees.species.fungal"] = {
+   humidity = "Normal",
+   name = "菌类",
+   temperature = "Normal",
+  },
+  ["extrabees.species.glowstone"] = {
+   humidity = "Arid",
+   name = "怒视",
+   temperature = "Hellish",
+  },
+  ["extrabees.species.glutinous"] = {
+   humidity = "Damp",
+   name = "胶质",
+   temperature = "Warm",
+  },
+  ["extrabees.species.gnawing"] = {
+   humidity = "Arid",
+   name = "痛苦",
+   temperature = "Hot",
+  },
+  ["extrabees.species.gold"] = {
+   humidity = "Normal",
+   name = "金闪",
+   temperature = "Normal",
+  },
+  ["extrabees.species.granite"] = {
+   humidity = "Normal",
+   name = "坚毅",
+   temperature = "Normal",
+  },
+  ["extrabees.species.gray"] = {
+   humidity = "Normal",
+   name = "岩灰",
+   temperature = "Normal",
+  },
+  ["extrabees.species.green"] = {
+   humidity = "Normal",
+   name = "翠绿",
+   temperature = "Normal",
+  },
+  ["extrabees.species.growing"] = {
+   humidity = "Normal",
+   name = "生长",
+   temperature = "Normal",
+  },
+  ["extrabees.species.hazardous"] = {
+   humidity = "Arid",
+   name = "冒险",
+   temperature = "Hot",
+  },
+  ["extrabees.species.infectious"] = {
+   humidity = "Normal",
+   name = "传染",
+   temperature = "Normal",
+  },
+  ["extrabees.species.ink"] = {
+   humidity = "Damp",
+   name = "墨污",
+   temperature = "Normal",
+  },
+  ["extrabees.species.iron"] = {
+   humidity = "Normal",
+   name = "铁锈",
+   temperature = "Normal",
+  },
+  ["extrabees.species.jaded"] = {
+   humidity = "Normal",
+   name = "翡翠",
+   temperature = "Normal",
+  },
+  ["extrabees.species.lapis"] = {
+   humidity = "Normal",
+   name = "青晶",
+   temperature = "Normal",
+  },
+  ["extrabees.species.latex"] = {
+   humidity = "Normal",
+   name = "橡胶",
+   temperature = "Normal",
+  },
+  ["extrabees.species.lead"] = {
+   humidity = "Normal",
+   name = "铅质",
+   temperature = "Normal",
+  },
+  ["extrabees.species.lightblue"] = {
+   humidity = "Normal",
+   name = "天蓝",
+   temperature = "Normal",
+  },
+  ["extrabees.species.lightgray"] = {
+   humidity = "Normal",
+   name = "尘灰",
+   temperature = "Normal",
+  },
+  ["extrabees.species.limegreen"] = {
+   humidity = "Normal",
+   name = "柳黄",
+   temperature = "Normal",
+  },
+  ["extrabees.species.magenta"] = {
+   humidity = "Normal",
+   name = "芍红",
+   temperature = "Normal",
+  },
+  ["extrabees.species.malicious"] = {
+   humidity = "Damp",
+   name = "恶意",
+   temperature = "Warm",
+  },
+  ["extrabees.species.milk"] = {
+   humidity = "Normal",
+   name = "牛奶",
+   temperature = "Normal",
+  },
+  ["extrabees.species.mineral"] = {
+   humidity = "Normal",
+   name = "弹性",
+   temperature = "Normal",
+  },
+  ["extrabees.species.mystical"] = {
+   humidity = "Normal",
+   name = "神秘",
+   temperature = "Normal",
+  },
+  ["extrabees.species.nickel"] = {
+   humidity = "Normal",
+   name = "含镍",
+   temperature = "Normal",
+  },
+  ["extrabees.species.nuclear"] = {
+   humidity = "Normal",
+   name = "核能",
+   temperature = "Normal",
+  },
+  ["extrabees.species.ocean"] = {
+   humidity = "Damp",
+   name = "海洋",
+   temperature = "Normal",
+  },
+  ["extrabees.species.oil"] = {
+   humidity = "Normal",
+   name = "含油",
+   temperature = "Normal",
+  },
+  ["extrabees.species.orange"] = {
+   humidity = "Normal",
+   name = "琥橙",
+   temperature = "Normal",
+  },
+  ["extrabees.species.pink"] = {
+   humidity = "Normal",
+   name = "薰粉",
+   temperature = "Normal",
+  },
+  ["extrabees.species.platinum"] = {
+   humidity = "Normal",
+   name = "铂金",
+   temperature = "Normal",
+  },
+  ["extrabees.species.prehistoric"] = {
+   humidity = "Normal",
+   name = "史前",
+   temperature = "Normal",
+  },
+  ["extrabees.species.primeval"] = {
+   humidity = "Normal",
+   name = "原始",
+   temperature = "Normal",
+  },
+  ["extrabees.species.purple"] = {
+   humidity = "Normal",
+   name = "靛紫",
+   temperature = "Normal",
+  },
+  ["extrabees.species.quantum"] = {
+   humidity = "Normal",
+   name = "微光量子",
+   temperature = "Normal",
+  },
+  ["extrabees.species.red"] = {
+   humidity = "Normal",
+   name = "朱红",
+   temperature = "Normal",
+  },
+  ["extrabees.species.relic"] = {
+   humidity = "Normal",
+   name = "遗迹",
+   temperature = "Normal",
+  },
+  ["extrabees.species.resin"] = {
+   humidity = "Normal",
+   name = "树脂",
+   temperature = "Normal",
+  },
+  ["extrabees.species.ripening"] = {
+   humidity = "Normal",
+   name = "成熟",
+   temperature = "Normal",
+  },
+  ["extrabees.species.river"] = {
+   humidity = "Damp",
+   name = "河流",
+   temperature = "Normal",
+  },
+  ["extrabees.species.rock"] = {
+   humidity = "Normal",
+   name = "石头",
+   temperature = "Normal",
+  },
+  ["extrabees.species.rotten"] = {
+   humidity = "Arid",
+   name = "衰败",
+   temperature = "Hot",
+  },
+  ["extrabees.species.ruby"] = {
+   humidity = "Normal",
+   name = "红宝石",
+   temperature = "Normal",
+  },
+  ["extrabees.species.sapphire"] = {
+   humidity = "Normal",
+   name = "蓝宝石",
+   temperature = "Normal",
+  },
+  ["extrabees.species.shadow"] = {
+   humidity = "Arid",
+   name = "阴影",
+   temperature = "Hellish",
+  },
+  ["extrabees.species.silver"] = {
+   humidity = "Normal",
+   name = "银辉",
+   temperature = "Normal",
+  },
+  ["extrabees.species.spatial"] = {
+   humidity = "Normal",
+   name = "空间",
+   temperature = "Cold",
+  },
+  ["extrabees.species.sticky"] = {
+   humidity = "Normal",
+   name = "黏液",
+   temperature = "Normal",
+  },
+  ["extrabees.species.stone"] = {
+   humidity = "Normal",
+   name = "忍耐",
+   temperature = "Normal",
+  },
+  ["extrabees.species.sugar"] = {
+   humidity = "Normal",
+   name = "含糖",
+   temperature = "Normal",
+  },
+  ["extrabees.species.swamp"] = {
+   humidity = "Damp",
+   name = "潮湿",
+   temperature = "Normal",
+  },
+  ["extrabees.species.sweet"] = {
+   humidity = "Normal",
+   name = "甜美",
+   temperature = "Normal",
+  },
+  ["extrabees.species.tempered"] = {
+   humidity = "Arid",
+   name = "愤怒",
+   temperature = "Hellish",
+  },
+  ["extrabees.species.thriving"] = {
+   humidity = "Normal",
+   name = "兴旺",
+   temperature = "Normal",
+  },
+  ["extrabees.species.tin"] = {
+   humidity = "Normal",
+   name = "锡灰",
+   temperature = "Normal",
+  },
+  ["extrabees.species.unstable"] = {
+   humidity = "Normal",
+   name = "不稳",
+   temperature = "Normal",
+  },
+  ["extrabees.species.unusual"] = {
+   humidity = "Normal",
+   name = "异常",
+   temperature = "Cold",
+  },
+  ["extrabees.species.virulent"] = {
+   humidity = "Damp",
+   name = "剧毒",
+   temperature = "Warm",
+  },
+  ["extrabees.species.viscous"] = {
+   humidity = "Damp",
+   name = "黏性",
+   temperature = "Warm",
+  },
+  ["extrabees.species.volcanic"] = {
+   humidity = "Arid",
+   name = "火山",
+   temperature = "Hellish",
+  },
+  ["extrabees.species.water"] = {
+   humidity = "Damp",
+   name = "水生",
+   temperature = "Normal",
+  },
+  ["extrabees.species.white"] = {
+   humidity = "Normal",
+   name = "素白",
+   temperature = "Normal",
+  },
+  ["extrabees.species.yellorium"] = {
+   humidity = "Normal",
+   name = "黄铀",
+   temperature = "Normal",
+  },
+  ["extrabees.species.yellow"] = {
+   humidity = "Normal",
+   name = "藏黄",
+   temperature = "Normal",
+  },
+  ["extrabees.species.zinc"] = {
+   humidity = "Normal",
+   name = "镀锌",
+   temperature = "Normal",
+  },
+  ["forestry.speciesAgrarian"] = {
+   humidity = "Normal",
+   name = "农耕",
+   temperature = "Normal",
+  },
+  ["forestry.speciesAustere"] = {
+   humidity = "Arid",
+   name = "苦行",
+   temperature = "Hot",
+  },
+  ["forestry.speciesAvenging"] = {
+   humidity = "Normal",
+   name = "复仇",
+   temperature = "Normal",
+  },
+  ["forestry.speciesBoggy"] = {
+   humidity = "Damp",
+   name = "泥沼",
+   temperature = "Normal",
+  },
+  ["forestry.speciesCommon"] = {
+   humidity = "Normal",
+   name = "寻常",
+   temperature = "Normal",
+  },
+  ["forestry.speciesCultivated"] = {
+   humidity = "Normal",
+   name = "田野",
+   temperature = "Normal",
+  },
+  ["forestry.speciesDemonic"] = {
+   humidity = "Arid",
+   name = "恶魔",
+   temperature = "Hellish",
+  },
+  ["forestry.speciesDiligent"] = {
+   humidity = "Normal",
+   name = "勤奋",
+   temperature = "Normal",
+  },
+  ["forestry.speciesEdenic"] = {
+   humidity = "Damp",
+   name = "伊甸",
+   temperature = "Warm",
+  },
+  ["forestry.speciesEnded"] = {
+   humidity = "Normal",
+   name = "脉动末影",
+   temperature = "Cold",
+  },
+  ["forestry.speciesExotic"] = {
+   humidity = "Damp",
+   name = "异国",
+   temperature = "Warm",
+  },
+  ["forestry.speciesFarmerly"] = {
+   humidity = "Normal",
+   name = "稼穑",
+   temperature = "Normal",
+  },
+  ["forestry.speciesFiendish"] = {
+   humidity = "Arid",
+   name = "残忍",
+   temperature = "Hellish",
+  },
+  ["forestry.speciesForest"] = {
+   humidity = "Normal",
+   name = "森林",
+   temperature = "Normal",
+  },
+  ["forestry.speciesFrugal"] = {
+   humidity = "Arid",
+   name = "节俭",
+   temperature = "Hot",
+  },
+  ["forestry.speciesGlacial"] = {
+   humidity = "Normal",
+   name = "冰河",
+   temperature = "Icy",
+  },
+  ["forestry.speciesHermitic"] = {
+   humidity = "Normal",
+   name = "遁世",
+   temperature = "Normal",
+  },
+  ["forestry.speciesHeroic"] = {
+   humidity = "Normal",
+   name = "英雄",
+   temperature = "Normal",
+  },
+  ["forestry.speciesIcy"] = {
+   humidity = "Normal",
+   name = "严寒",
+   temperature = "Icy",
+  },
+  ["forestry.speciesImperial"] = {
+   humidity = "Normal",
+   name = "帝皇",
+   temperature = "Normal",
+  },
+  ["forestry.speciesIndustrious"] = {
+   humidity = "Normal",
+   name = "敬业",
+   temperature = "Normal",
+  },
+  ["forestry.speciesLeporine"] = {
+   humidity = "Normal",
+   name = "野兔",
+   temperature = "Normal",
+  },
+  ["forestry.speciesMajestic"] = {
+   humidity = "Normal",
+   name = "庄严",
+   temperature = "Normal",
+  },
+  ["forestry.speciesMarshy"] = {
+   humidity = "Damp",
+   name = "沼泽",
+   temperature = "Normal",
+  },
+  ["forestry.speciesMeadows"] = {
+   humidity = "Normal",
+   name = "草原",
+   temperature = "Normal",
+  },
+  ["forestry.speciesMerry"] = {
+   humidity = "Normal",
+   name = "欢乐",
+   temperature = "Icy",
+  },
+  ["forestry.speciesMiry"] = {
+   humidity = "Damp",
+   name = "泥泞",
+   temperature = "Normal",
+  },
+  ["forestry.speciesModest"] = {
+   humidity = "Arid",
+   name = "温和",
+   temperature = "Hot",
+  },
+  ["forestry.speciesMonastic"] = {
+   humidity = "Normal",
+   name = "僧侣",
+   temperature = "Normal",
+  },
+  ["forestry.speciesNoble"] = {
+   humidity = "Normal",
+   name = "高尚",
+   temperature = "Normal",
+  },
+  ["forestry.speciesPhantasmal"] = {
+   humidity = "Normal",
+   name = "幻影",
+   temperature = "Cold",
+  },
+  ["forestry.speciesRural"] = {
+   humidity = "Normal",
+   name = "田园",
+   temperature = "Normal",
+  },
+  ["forestry.speciesSecluded"] = {
+   humidity = "Normal",
+   name = "归隐",
+   temperature = "Normal",
+  },
+  ["forestry.speciesSinister"] = {
+   humidity = "Arid",
+   name = "邪恶",
+   temperature = "Hellish",
+  },
+  ["forestry.speciesSpectral"] = {
+   humidity = "Normal",
+   name = "幽灵",
+   temperature = "Cold",
+  },
+  ["forestry.speciesSteadfast"] = {
+   humidity = "Normal",
+   name = "坚定",
+   temperature = "Normal",
+  },
+  ["forestry.speciesTipsy"] = {
+   humidity = "Normal",
+   name = "微醺",
+   temperature = "Icy",
+  },
+  ["forestry.speciesTricky"] = {
+   humidity = "Normal",
+   name = "捣蛋",
+   temperature = "Normal",
+  },
+  ["forestry.speciesTropical"] = {
+   humidity = "Damp",
+   name = "热带",
+   temperature = "Warm",
+  },
+  ["forestry.speciesUnweary"] = {
+   humidity = "Normal",
+   name = "不倦",
+   temperature = "Normal",
+  },
+  ["forestry.speciesValiant"] = {
+   humidity = "Normal",
+   name = "勇者",
+   temperature = "Normal",
+  },
+  ["forestry.speciesVengeful"] = {
+   humidity = "Normal",
+   name = "报仇",
+   temperature = "Normal",
+  },
+  ["forestry.speciesVindictive"] = {
+   humidity = "Normal",
+   name = "记恨",
+   temperature = "Normal",
+  },
+  ["forestry.speciesWintry"] = {
+   humidity = "Normal",
+   name = "凛冬",
+   temperature = "Icy",
+  },
+  ["gendustry.bee.black"] = {
+   humidity = "Normal",
+   name = "黑色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.blue"] = {
+   humidity = "Normal",
+   name = "蓝色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.brown"] = {
+   humidity = "Normal",
+   name = "棕色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.cyan"] = {
+   humidity = "Normal",
+   name = "青色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.derpious"] = {
+   humidity = "Normal",
+   name = "逗逼",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.gray"] = {
+   humidity = "Normal",
+   name = "灰色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.green"] = {
+   humidity = "Normal",
+   name = "绿色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.lightblue"] = {
+   humidity = "Normal",
+   name = "淡蓝色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.lime"] = {
+   humidity = "Normal",
+   name = "黄绿",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.magenta"] = {
+   humidity = "Normal",
+   name = "品红色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.orange"] = {
+   humidity = "Normal",
+   name = "橙色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.pink"] = {
+   humidity = "Normal",
+   name = "粉色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.purple"] = {
+   humidity = "Normal",
+   name = "紫色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.red"] = {
+   humidity = "Normal",
+   name = "红色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.silver"] = {
+   humidity = "Normal",
+   name = "淡灰",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.white"] = {
+   humidity = "Normal",
+   name = "白色",
+   temperature = "Normal",
+  },
+  ["gendustry.bee.yellow"] = {
+   humidity = "Normal",
+   name = "黄色",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesAcentauri"] = {
+   humidity = "Arid",
+   name = "半人马α",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesAir"] = {
+   humidity = "Damp",
+   name = "风之碎片",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesAluminium"] = {
+   humidity = "Arid",
+   name = "铝",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesAmber"] = {
+   humidity = "Normal",
+   name = "琥珀",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesAmericium"] = {
+   humidity = "Normal",
+   name = "镅",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesApatite"] = {
+   humidity = "Normal",
+   name = "磷灰石",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesArcaneshards"] = {
+   humidity = "Arid",
+   name = "奥术碎片",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesArgon"] = {
+   humidity = "Normal",
+   name = "氩",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesArsenic"] = {
+   humidity = "Normal",
+   name = "砷",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesAsh"] = {
+   humidity = "Arid",
+   name = "灰烬",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesAstralsilver"] = {
+   humidity = "Normal",
+   name = "星辰银",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesBarnarda"] = {
+   humidity = "Arid",
+   name = "巴纳德",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesBarnardac"] = {
+   humidity = "Arid",
+   name = "巴纳德C",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesBarnardae"] = {
+   humidity = "Arid",
+   name = "巴纳德E",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesBarnardaf"] = {
+   humidity = "Arid",
+   name = "巴纳德F",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesBedrockium"] = {
+   humidity = "Normal",
+   name = "基岩",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesBlackplutonium"] = {
+   humidity = "Arid",
+   name = "黑钚",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesCaelestis"] = {
+   humidity = "Normal",
+   name = "纯色",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesCallisto"] = {
+   humidity = "Damp",
+   name = "木卫四",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesCallistoice"] = {
+   humidity = "Normal",
+   name = "木卫四冰",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesCentauri"] = {
+   humidity = "Arid",
+   name = "半人马",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesCeres"] = {
+   humidity = "Arid",
+   name = "谷神星",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesCertus"] = {
+   humidity = "Normal",
+   name = "赛特斯",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesChaos"] = {
+   humidity = "Normal",
+   name = "混沌",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesChrome"] = {
+   humidity = "Arid",
+   name = "铬",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesClay"] = {
+   humidity = "Damp",
+   name = "黏土",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesCoal"] = {
+   humidity = "Normal",
+   name = "煤",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesConductiveiron"] = {
+   humidity = "Damp",
+   name = "导电铁",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesCoolant"] = {
+   humidity = "Arid",
+   name = "冷却液",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesCopper"] = {
+   humidity = "Normal",
+   name = "铜",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesCosmicneutronium"] = {
+   humidity = "Damp",
+   name = "宇宙中子态素",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesCryolite"] = {
+   humidity = "Normal",
+   name = "冰晶石",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesCryotheum"] = {
+   humidity = "Arid",
+   name = "极寒之凛冰",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesDarksteel"] = {
+   humidity = "Normal",
+   name = "玄钢",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesDeimos"] = {
+   humidity = "Damp",
+   name = "火卫二",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesDesh"] = {
+   humidity = "Arid",
+   name = "戴斯",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesDiamond"] = {
+   humidity = "Normal",
+   name = "钻石",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesDivided"] = {
+   humidity = "Normal",
+   name = "不稳定金属",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesDob"] = {
+   humidity = "Normal",
+   name = "魔晶",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesDragonessence"] = {
+   humidity = "Arid",
+   name = "龙之精华",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesDrake"] = {
+   humidity = "Damp",
+   name = "龙",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesEarth"] = {
+   humidity = "Normal",
+   name = "地之碎片",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesEctoplasma"] = {
+   humidity = "Arid",
+   name = "外质",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesElectricalsteel"] = {
+   humidity = "Damp",
+   name = "磁钢",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesElectrotine"] = {
+   humidity = "Normal",
+   name = "蓝石",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesElven"] = {
+   humidity = "Normal",
+   name = "精灵",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesEmerald"] = {
+   humidity = "Normal",
+   name = "绿宝石矿",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesEnceladus"] = {
+   humidity = "Normal",
+   name = "土卫二",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesEnddust"] = {
+   humidity = "Arid",
+   name = "末影粉末",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesEnderium"] = {
+   humidity = "Normal",
+   name = "末影（te）",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesEndermanhead"] = {
+   humidity = "Arid",
+   name = "末影人头",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesEndium"] = {
+   humidity = "Arid",
+   name = "终末",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesEndshard"] = {
+   humidity = "Normal",
+   name = "末影碎片",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesEnergeticalloy"] = {
+   humidity = "Damp",
+   name = "充能合金",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesEnergy"] = {
+   humidity = "Normal",
+   name = "能量",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesEssentia"] = {
+   humidity = "Normal",
+   name = "还魂",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesEuropa"] = {
+   humidity = "Normal",
+   name = "木卫二",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesEuropium"] = {
+   humidity = "Normal",
+   name = "铕",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesExplosive"] = {
+   humidity = "Arid",
+   name = "炸药",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesFertilizer"] = {
+   humidity = "Damp",
+   name = "肥料",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesFire"] = {
+   humidity = "Arid",
+   name = "火之碎片",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesFireessence"] = {
+   humidity = "Arid",
+   name = "火焰精华",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesFirestone"] = {
+   humidity = "Damp",
+   name = "火石",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesFluix"] = {
+   humidity = "Normal",
+   name = "福鲁伊克斯",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesFluorine"] = {
+   humidity = "Normal",
+   name = "氟",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesGaiaspirit"] = {
+   humidity = "Normal",
+   name = "盖亚之魂",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesGanymede"] = {
+   humidity = "Arid",
+   name = "木卫三",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesGlowstone"] = {
+   humidity = "Normal",
+   name = "荧石",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesGold"] = {
+   humidity = "Normal",
+   name = "金",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesHaumea"] = {
+   humidity = "Arid",
+   name = "妊神星",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesHelium"] = {
+   humidity = "Normal",
+   name = "氦",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesHydra"] = {
+   humidity = "Arid",
+   name = "九头蛇",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesHydrogen"] = {
+   humidity = "Normal",
+   name = "氢",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesIndium"] = {
+   humidity = "Normal",
+   name = "铟",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesInfinity"] = {
+   humidity = "Normal",
+   name = "无尽",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesInfinitycatalyst"] = {
+   humidity = "Damp",
+   name = "无尽催化剂",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesInfusedgold"] = {
+   humidity = "Damp",
+   name = "注魔金",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesIo"] = {
+   humidity = "Arid",
+   name = "木卫一",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesIridium"] = {
+   humidity = "Arid",
+   name = "铱",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesIron"] = {
+   humidity = "Normal",
+   name = "铁",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesJaegermeister"] = {
+   humidity = "Normal",
+   name = "野格",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesJupiter"] = {
+   humidity = "Arid",
+   name = "木星",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesKevlar"] = {
+   humidity = "Damp",
+   name = "凯芙拉",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesKrypton"] = {
+   humidity = "Normal",
+   name = "氪",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesLapis"] = {
+   humidity = "Normal",
+   name = "青金石",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesLapotron"] = {
+   humidity = "Damp",
+   name = "兰波顿",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesLead"] = {
+   humidity = "Damp",
+   name = "铅",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesLedox"] = {
+   humidity = "Normal",
+   name = "深铅",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesLich"] = {
+   humidity = "Arid",
+   name = "巫妖",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesLithium"] = {
+   humidity = "Normal",
+   name = "锂",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesLutetium"] = {
+   humidity = "Normal",
+   name = "镥",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesMachinist"] = {
+   humidity = "Normal",
+   name = "机械师",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesMakemake"] = {
+   humidity = "Arid",
+   name = "鸟神星",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesManasteel"] = {
+   humidity = "Normal",
+   name = "魔力钢",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesManganese"] = {
+   humidity = "Arid",
+   name = "锰",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesMars"] = {
+   humidity = "Arid",
+   name = "火星",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesMercury"] = {
+   humidity = "Arid",
+   name = "水星",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesMeteoriciron"] = {
+   humidity = "Arid",
+   name = "陨铁",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesMica"] = {
+   humidity = "Normal",
+   name = "云母",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesMiranda"] = {
+   humidity = "Arid",
+   name = "天卫五",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesMithril"] = {
+   humidity = "Normal",
+   name = "秘银",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesMmm"] = {
+   humidity = "Normal",
+   name = "M-M-M",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesMoon"] = {
+   humidity = "Normal",
+   name = "月球",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesMysteriouscrystal"] = {
+   humidity = "Arid",
+   name = "神秘水晶",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesMytryl"] = {
+   humidity = "Normal",
+   name = "深空秘银",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesNaga"] = {
+   humidity = "Damp",
+   name = "娜迦",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesNaquadah"] = {
+   humidity = "Arid",
+   name = "硅岩",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesNaquadria"] = {
+   humidity = "Arid",
+   name = "超能硅岩",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesNeodymium"] = {
+   humidity = "Normal",
+   name = "钕",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesNeon"] = {
+   humidity = "Normal",
+   name = "氖",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesNeptune"] = {
+   humidity = "Damp",
+   name = "海王星",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesNetherite"] = {
+   humidity = "Arid",
+   name = "下界合金",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesNethershard"] = {
+   humidity = "Arid",
+   name = "下界碎片",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesNeutronium"] = {
+   humidity = "Damp",
+   name = "中子",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesNickel"] = {
+   humidity = "Normal",
+   name = "镍",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesNitrogen"] = {
+   humidity = "Normal",
+   name = "氮",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesOberon"] = {
+   humidity = "Arid",
+   name = "天卫四",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesOil"] = {
+   humidity = "Damp",
+   name = "石油",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesOlivine"] = {
+   humidity = "Normal",
+   name = "橄榄石",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesOrder"] = {
+   humidity = "Normal",
+   name = "秩序",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesOriharukon"] = {
+   humidity = "Damp",
+   name = "奥利哈钢",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesOsmium"] = {
+   humidity = "Arid",
+   name = "锇",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesOxygen"] = {
+   humidity = "Normal",
+   name = "氧",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesPeat"] = {
+   humidity = "Normal",
+   name = "泥炭",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesPhobos"] = {
+   humidity = "Arid",
+   name = "火卫一",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesPhosphorus"] = {
+   humidity = "Normal",
+   name = "磷",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesPlatinum"] = {
+   humidity = "Arid",
+   name = "铂",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesPluto"] = {
+   humidity = "Arid",
+   name = "冥王星",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesPlutonium"] = {
+   humidity = "Normal",
+   name = "钚",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesPrismatic"] = {
+   humidity = "Damp",
+   name = "海晶",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesProteus"] = {
+   humidity = "Normal",
+   name = "海卫八",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesPulsatingiron"] = {
+   humidity = "Damp",
+   name = "脉冲铁",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesPyrotheum"] = {
+   humidity = "Arid",
+   name = "烈焰之炽焱",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesQuantium"] = {
+   humidity = "Arid",
+   name = "量子",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesQuicksilver"] = {
+   humidity = "Normal",
+   name = "水银",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesRareearth"] = {
+   humidity = "Normal",
+   name = "稀土",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesRedalloy"] = {
+   humidity = "Normal",
+   name = "红色合金",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesRedgarnet"] = {
+   humidity = "Damp",
+   name = "红石榴石",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesRedstone"] = {
+   humidity = "Normal",
+   name = "红石",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesRedstonealloy"] = {
+   humidity = "Normal",
+   name = "红石合金",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesRuby"] = {
+   humidity = "Damp",
+   name = "红宝石矿",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesRune"] = {
+   humidity = "Arid",
+   name = "符文",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesSalismundus"] = {
+   humidity = "Normal",
+   name = "世界盐",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesSalty"] = {
+   humidity = "Arid",
+   name = "盐",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesSandwich"] = {
+   humidity = "Normal",
+   name = "三明治",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesSapphire"] = {
+   humidity = "Normal",
+   name = "蓝宝石矿",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesSaturn"] = {
+   humidity = "Normal",
+   name = "土星",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesSeaweed"] = {
+   humidity = "Damp",
+   name = "海藻",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesShadowmetal"] = {
+   humidity = "Normal",
+   name = "暗影金属",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesSilver"] = {
+   humidity = "Normal",
+   name = "银",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesSilverfish"] = {
+   humidity = "Arid",
+   name = "蠹虫",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesSlimeball"] = {
+   humidity = "Damp",
+   name = "黏液球",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesSnowqueen"] = {
+   humidity = "Arid",
+   name = "冰雪女王",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesSpace"] = {
+   humidity = "Arid",
+   name = "宇宙",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesSparkeling"] = {
+   humidity = "Normal",
+   name = "凋灵",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesStainlesssteel"] = {
+   humidity = "Normal",
+   name = "不锈钢",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesStardust"] = {
+   humidity = "Arid",
+   name = "星尘",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesSteel"] = {
+   humidity = "Normal",
+   name = "钢铁",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesStickyresin"] = {
+   humidity = "Normal",
+   name = "黏性树脂",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesSulfur"] = {
+   humidity = "Normal",
+   name = "硫",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesSunnarium"] = {
+   humidity = "Normal",
+   name = "阳光化合物",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesTainted"] = {
+   humidity = "Normal",
+   name = "腐化",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesTceti"] = {
+   humidity = "Damp",
+   name = "鲸鱼座T星",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesTcetie"] = {
+   humidity = "Damp",
+   name = "鲸鱼座T星E",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesTea"] = {
+   humidity = "Normal",
+   name = "茶",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesTerrasteel"] = {
+   humidity = "Normal",
+   name = "泰拉钢",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesThauminite"] = {
+   humidity = "Normal",
+   name = "秘晶",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesThaumiumdust"] = {
+   humidity = "Normal",
+   name = "神秘尘",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesThaumiumshard"] = {
+   humidity = "Normal",
+   name = "神秘碎片",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesThorium"] = {
+   humidity = "Normal",
+   name = "钍",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesTin"] = {
+   humidity = "Normal",
+   name = "锡",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesTitan"] = {
+   humidity = "Arid",
+   name = "土卫六",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesTitanium"] = {
+   humidity = "Arid",
+   name = "钛",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesTrinium"] = {
+   humidity = "Normal",
+   name = "三元金属",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesTriton"] = {
+   humidity = "Damp",
+   name = "海卫一",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesTungsten"] = {
+   humidity = "Arid",
+   name = "钨",
+   temperature = "Hot",
+  },
+  ["gregtech.bee.speciesUnknownwater"] = {
+   humidity = "Normal",
+   name = "不明液体",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesUranium"] = {
+   humidity = "Normal",
+   name = "铀",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesUranus"] = {
+   humidity = "Normal",
+   name = "天王星",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesUrghast"] = {
+   humidity = "Arid",
+   name = "暮色恶魂",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesVega"] = {
+   humidity = "Arid",
+   name = "织女一",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesVegab"] = {
+   humidity = "Arid",
+   name = "织女一B",
+   temperature = "Cold",
+  },
+  ["gregtech.bee.speciesVenus"] = {
+   humidity = "Arid",
+   name = "金星",
+   temperature = "Hellish",
+  },
+  ["gregtech.bee.speciesVibrantalloy"] = {
+   humidity = "Damp",
+   name = "脉冲合金",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesWalrus"] = {
+   humidity = "Damp",
+   name = "海象",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesWater"] = {
+   humidity = "Normal",
+   name = "水之碎片",
+   temperature = "Normal",
+  },
+  ["gregtech.bee.speciesXenon"] = {
+   humidity = "Normal",
+   name = "氙",
+   temperature = "Icy",
+  },
+  ["gregtech.bee.speciesYellowgarnet"] = {
+   humidity = "Damp",
+   name = "黄石榴石",
+   temperature = "Warm",
+  },
+  ["gregtech.bee.speciesZinc"] = {
+   humidity = "Normal",
+   name = "锌",
+   temperature = "Normal",
+  },
+  ["gtpp.bee.speciesDragon Blood"] = {
+   humidity = "Arid",
+   name = "龙血",
+   temperature = "Normal",
+  },
+  ["gtpp.bee.speciesForce"] = {
+   humidity = "Normal",
+   name = "力量",
+   temperature = "Hot",
+  },
+  ["magicbees.speciesAESkystone"] = {
+   humidity = "Arid",
+   name = "天石",
+   temperature = "Hot",
+  },
+  ["magicbees.speciesAbandoned"] = {
+   humidity = "Normal",
+   name = "遗忘",
+   temperature = "Cold",
+  },
+  ["magicbees.speciesAluminum"] = {
+   humidity = "Normal",
+   name = "亮铝",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesApatite"] = {
+   humidity = "Normal",
+   name = "磷化",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesArcane"] = {
+   humidity = "Normal",
+   name = "奥能",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesArdite"] = {
+   humidity = "Arid",
+   name = "阿迪特",
+   temperature = "Hot",
+  },
+  ["magicbees.speciesAttuned"] = {
+   humidity = "Normal",
+   name = "谐振",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesAware"] = {
+   humidity = "Normal",
+   name = "感知",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesBigBad"] = {
+   humidity = "Normal",
+   name = "大坏蛋",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesBotAlfheim"] = {
+   humidity = "Normal",
+   name = "亚尔夫海姆",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesBotBlossom"] = {
+   humidity = "Normal",
+   name = "花开",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesBotBotanic"] = {
+   humidity = "Normal",
+   name = "植物",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesBotDreaming"] = {
+   humidity = "Normal",
+   name = "梦境",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesBotFloral"] = {
+   humidity = "Normal",
+   name = "花海",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesBotRooted"] = {
+   humidity = "Normal",
+   name = "生根",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesBotSomnolent"] = {
+   humidity = "Normal",
+   name = "催眠",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesCatty"] = {
+   humidity = "Normal",
+   name = "野猫",
+   temperature = "Hot",
+  },
+  ["magicbees.speciesCertus"] = {
+   humidity = "Normal",
+   name = "定型",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesCharmed"] = {
+   humidity = "Normal",
+   name = "魅惑",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesCobalt"] = {
+   humidity = "Arid",
+   name = "辉钴",
+   temperature = "Hot",
+  },
+  ["magicbees.speciesCopper"] = {
+   humidity = "Normal",
+   name = "紫铜",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesCrumbling"] = {
+   humidity = "Arid",
+   name = "崩溃",
+   temperature = "Hot",
+  },
+  ["magicbees.speciesDiamond"] = {
+   humidity = "Normal",
+   name = "碎片钻石",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesDoctoral"] = {
+   humidity = "Normal",
+   name = "博士",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesDraconic"] = {
+   humidity = "Normal",
+   name = "恶龙",
+   temperature = "Cold",
+  },
+  ["magicbees.speciesEarthen"] = {
+   humidity = "Normal",
+   name = "陶土",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesEldritch"] = {
+   humidity = "Normal",
+   name = "怪异",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesEmerald"] = {
+   humidity = "Normal",
+   name = "宝石",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesEnchanted"] = {
+   humidity = "Normal",
+   name = "蕴魔",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesEsoteric"] = {
+   humidity = "Normal",
+   name = "玄奥",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesEthereal"] = {
+   humidity = "Normal",
+   name = "以太",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesFirey"] = {
+   humidity = "Normal",
+   name = "烈焰",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesFluix"] = {
+   humidity = "Normal",
+   name = "福鲁伊克斯水晶",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesForlorn"] = {
+   humidity = "Normal",
+   name = "绝望",
+   temperature = "Cold",
+  },
+  ["magicbees.speciesGhastly"] = {
+   humidity = "Normal",
+   name = "幽魂",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesGold"] = {
+   humidity = "Normal",
+   name = "黄金",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesHateful"] = {
+   humidity = "Arid",
+   name = "憎恶",
+   temperature = "Hellish",
+  },
+  ["magicbees.speciesHorse"] = {
+   humidity = "Normal",
+   name = "骏马",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesInfernal"] = {
+   humidity = "Arid",
+   name = "地狱",
+   temperature = "Hellish",
+  },
+  ["magicbees.speciesInvisible"] = {
+   humidity = "Normal",
+   name = "隐形",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesIron"] = {
+   humidity = "Normal",
+   name = "灰铁",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesLead"] = {
+   humidity = "Normal",
+   name = "黑铅",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesLordly"] = {
+   humidity = "Normal",
+   name = "贵族",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesManyullyn"] = {
+   humidity = "Arid",
+   name = "玛玉灵",
+   temperature = "Hot",
+  },
+  ["magicbees.speciesMutable"] = {
+   humidity = "Normal",
+   name = "善变",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesMysterious"] = {
+   humidity = "Normal",
+   name = "奥秘",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesMystical"] = {
+   humidity = "Normal",
+   name = "玄秘",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesNameless"] = {
+   humidity = "Normal",
+   name = "无名",
+   temperature = "Cold",
+  },
+  ["magicbees.speciesOblivion"] = {
+   humidity = "Normal",
+   name = "湮没",
+   temperature = "Cold",
+  },
+  ["magicbees.speciesPupil"] = {
+   humidity = "Arid",
+   name = "学徒",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesSavant"] = {
+   humidity = "Arid",
+   name = "专家",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesScholarly"] = {
+   humidity = "Arid",
+   name = "博学",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesSheepish"] = {
+   humidity = "Normal",
+   name = "肥羊",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesSilicon"] = {
+   humidity = "Normal",
+   name = "硅晶",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesSilver"] = {
+   humidity = "Normal",
+   name = "白银",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesSkulking"] = {
+   humidity = "Normal",
+   name = "诡隐",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesSmouldering"] = {
+   humidity = "Normal",
+   name = "闷烧",
+   temperature = "Hellish",
+  },
+  ["magicbees.speciesSorcerous"] = {
+   humidity = "Arid",
+   name = "巫术",
+   temperature = "Hot",
+  },
+  ["magicbees.speciesSoul"] = {
+   humidity = "Normal",
+   name = "魂魄",
+   temperature = "Hellish",
+  },
+  ["magicbees.speciesSpidery"] = {
+   humidity = "Normal",
+   name = "蜘蛛",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesSpirit"] = {
+   humidity = "Normal",
+   name = "精神",
+   temperature = "Warm",
+  },
+  ["magicbees.speciesSpiteful"] = {
+   humidity = "Arid",
+   name = "恶毒",
+   temperature = "Hellish",
+  },
+  ["magicbees.speciesSupernatural"] = {
+   humidity = "Normal",
+   name = "超能",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCAir"] = {
+   humidity = "Normal",
+   name = "灵气",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCBatty"] = {
+   humidity = "Normal",
+   name = "火蝠",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCBeef"] = {
+   humidity = "Normal",
+   name = "壮牛",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCBrainy"] = {
+   humidity = "Normal",
+   name = "怒尸",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCChaos"] = {
+   humidity = "Normal",
+   name = "朴实",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCChicken"] = {
+   humidity = "Normal",
+   name = "家禽",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCEarth"] = {
+   humidity = "Normal",
+   name = "泥土",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCEmpowering"] = {
+   humidity = "Normal",
+   name = "充能",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCEssentia"] = {
+   humidity = "Normal",
+   name = "源质",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCFire"] = {
+   humidity = "Arid",
+   name = "灼热",
+   temperature = "Hot",
+  },
+  ["magicbees.speciesTCFlux"] = {
+   humidity = "Normal",
+   name = "咒波",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCHungry"] = {
+   humidity = "Normal",
+   name = "饕餮",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCNexus"] = {
+   humidity = "Normal",
+   name = "联结",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCOrder"] = {
+   humidity = "Normal",
+   name = "奇术",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCPork"] = {
+   humidity = "Normal",
+   name = "猪猡",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCPure"] = {
+   humidity = "Normal",
+   name = "纯净",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCRejuvenating"] = {
+   humidity = "Normal",
+   name = "复兴",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCVis"] = {
+   humidity = "Normal",
+   name = "魔力",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCVoid"] = {
+   humidity = "Normal",
+   name = "虚空",
+   temperature = "Icy",
+  },
+  ["magicbees.speciesTCWater"] = {
+   humidity = "Damp",
+   name = "流水",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTCWispy"] = {
+   humidity = "Normal",
+   name = "轻灵",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTimely"] = {
+   humidity = "Normal",
+   name = "瞬息",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTin"] = {
+   humidity = "Normal",
+   name = "白锡",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesTransmuting"] = {
+   humidity = "Normal",
+   name = "蜕变",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesUnusual"] = {
+   humidity = "Normal",
+   name = "非凡",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesWatery"] = {
+   humidity = "Normal",
+   name = "潮涌",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesWindy"] = {
+   humidity = "Normal",
+   name = "疾风",
+   temperature = "Normal",
+  },
+  ["magicbees.speciesWithering"] = {
+   humidity = "Arid",
+   name = "凋零",
+   temperature = "Hellish",
+  },
+ },
+}
